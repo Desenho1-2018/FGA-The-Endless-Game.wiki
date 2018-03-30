@@ -21,7 +21,7 @@
 
 ---------------------------------------
 # Plano de Elicitação de Requisitos
-* [Plano de Elicitação]()
+* [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/plano_de_elicitacao)
 
 ### Técnicas Aplicadas
 * [Brainstorming]()
