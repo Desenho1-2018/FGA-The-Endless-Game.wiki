@@ -17,6 +17,6 @@
 
 ### Questão 01
 
-![1](https://ibb.co/ex9JPn)
+![1](https://image.ibb.co/jawyPn/pt2.png)
 [Clique aqui](https://ibb.co/ex9JPn) para ampliar a imagem
 
