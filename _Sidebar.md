@@ -2,8 +2,6 @@
 * [Home | Início]()
 * [Apresentação]()
 ***
-
-----------------------------------------
 # Pré-rastreabilidade
 
 * [Rich Picture]()
