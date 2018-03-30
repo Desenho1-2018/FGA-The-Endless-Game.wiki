@@ -14,11 +14,11 @@
 <p align ="justify"> No dia 26/03/2018 as 21 horas foi publicado o seguinte questionário visando a coleta dos desejos e caracterísitcas do público alvo.
 <p align ="justify"> O questionario ficou aberto do dia 26/03/2018 (21:00) até o dia 27/03/2018 (21:00) e foi públicado páginas do facebook tanto da FGA quanto do curso Engenharia de Software
 <p align ="justify"> Observação: As questões que possuem grau de 0 a 4 possuem a seguinte legenda:
-* 0 - Detesto
-* 1 - Não gosto
-* 2 - Tanto faz
-* 3 - Gosto
-* 4 - Gosto muito
+0 - Detesto  
+1 - Não gosto  
+2 - Tanto faz  
+3 - Gosto  
+4 - Gosto muito  
 
 ### Introdução do Questionário
 
