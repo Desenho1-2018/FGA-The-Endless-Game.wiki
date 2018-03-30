@@ -4,15 +4,15 @@
 
 ## Índice
 [1. Introdução](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#1-introdu%C3%A7%C3%A3o)  
-[2. EAR](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#2-ear)
-[2.1. Categorias dos Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#21-categorias-dos-riscos-ear)
-[3. SWOT](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#3-swot)
-[4. Análise Quantitativa dos Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#4-an%C3%A1lise-quantitativa-dos-riscos)
-[4.1 Probabilidade](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#41-probabilidade)
-[4.2 Impacto](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#42-impacto)
-[4.3 Matriz Probabilidade X Impacto](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#43-matriz-probabilidade-x-impacto)
-[4.4 Prioridade](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#44-prioridade)
-[# 5. Referências Bibliográficas](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#5-refer%C3%AAncias-bibliogr%C3%A1ficas)
+[2. EAR](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#2-ear)  
+[2.1. Categorias dos Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#21-categorias-dos-riscos-ear)  
+[3. SWOT](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#3-swot)  
+[4. Análise Quantitativa dos Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#4-an%C3%A1lise-quantitativa-dos-riscos)  
+[4.1 Probabilidade](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#41-probabilidade)  
+[4.2 Impacto](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#42-impacto)  
+[4.3 Matriz Probabilidade X Impacto](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#43-matriz-probabilidade-x-impacto)  
+[4.4 Prioridade](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#44-prioridade)  
+[5. Referências Bibliográficas](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#5-refer%C3%AAncias-bibliogr%C3%A1ficas)  
 
 # 1. Introdução
 <p align ="justify"> O plano de gerenciamentos de riscos tem o objetivo de identificar, realizar a análise, planejar as respostas e controlar os riscos encontrados, ou seja, estabelecer a visão do que acontecerá quando um risco for encontrado no projeto. Assim podendo minimizar os impactos negativos e ampliar os positivos. 
