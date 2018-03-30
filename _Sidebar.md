@@ -25,7 +25,7 @@
 
 ### Técnicas Aplicadas
 * [Brainstorming]()
-* [Questionário]()
+* [Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario)
 * [Observação Participativa]()
 * [MoSCoW]()
 ----------------------------------------
