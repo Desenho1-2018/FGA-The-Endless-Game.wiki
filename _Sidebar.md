@@ -7,6 +7,18 @@
 * [Rich Picture]()
 
 ---------------------------------------
+# Gestão de Projeto
+* [Cronograma]()
+* [Metodologia do Projeto]()
+* [Planos de Gestão]()
+   * [Plano de Escopo]()
+   * [Plano de Custos]()
+   * [Plano de Recursos Humanos]()
+   * [Plano de Comunicação]()
+   * [Plano de Riscos]()
+   * [Plano de Partes Interessadas]()
+
+---------------------------------------
 # Plano de Elicitação de Requisitos
 * [Plano de Elicitação]()
 
