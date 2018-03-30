@@ -6,13 +6,19 @@
 
 ## Índice
 
-[Questionário]()   
-[Resultados]()   
+[Questionário]()
+[Resultados]()
 
-## 1 - Questionario
+## Questionario
 
 <p align ="justify"> No dia 26/03/2018 as 21 horas foi publicado o seguinte questionário visando a coleta dos desejos e caracterísitcas do público alvo.
-<p align ="justify">  O questionario ficou aberto do dia 26/03/2018 (21:00) até o dia 28/03/2018 (21:00) e foi públicado páginas do facebook tanto da FGA quanto do curso Engenharia de Software
+<p align ="justify"> O questionario ficou aberto do dia 26/03/2018 (21:00) até o dia 27/03/2018 (21:00) e foi públicado páginas do facebook tanto da FGA quanto do curso Engenharia de Software
+<p align ="justify"> Observação: As questões que possuem grau de 0 a 4 possuem a seguinte legenda:
+* 0 - Detesto
+* 1 - Não gosto
+* 2 - Tanto faz
+* 3 - Gosto
+* 4 - Gosto muito
 
 ### Introdução do Questionário
 
@@ -68,3 +74,62 @@ ao questionario. Saber tal número é importante pois como o questionário foi a
 
 
 <p align ="justify"> Tal questão visa classificar o grau de preferência do público alvo por puzzles em jogos de estratégia.
+
+
+## Resultados
+
+<p align ="justify"> Após o fechamento do questionário foram verificadas 135 respostas. Os resultados de cada questão estão descritos a seguir:
+
+### Questão 01
+
+![1](https://image.ibb.co/dP8pVS/Voc_ou_foi_aluna_o_de_engenharia_de_software.png)
+
+
+<p align ="justify"> Como esperado pela equipe tanto o público alvo quanto outras pessoas responderam o questionário. Entretanto, a maioria (aproximadamente 75%)
+de respostas foi de alunos ou ex alunos de engenharia de software.
+
+
+### Questão 02
+
+![1](https://image.ibb.co/kQRbAS/Qual_das_c_meras_a_seguir_voc_prefere_em_um_jogo.png)
+
+
+<p align ="justify"> Fica claro que aproximadamente 67% das pessoas questionadas preferem o estilo
+de câmera presente no jogo 'Pokemon Fire Red'.
+
+### Questão 03
+
+![1](https://image.ibb.co/mFagc7/De_0_a_4_o_quanto_voc_curte_batalhas_em_um_jogo_de_estrat_gia.png)
+
+
+<p align ="justify"> 80 respostas das 135 mostram que a maioria das pessoas gosta muito de batalhas em jogos de estratégia.
+
+### Questão 04
+
+![1](https://image.ibb.co/iau7H7/Quais_dessas_mat_rias_a_seguir_voc_gostaria_de_ver_como_boss_ou_fase_do_jogo_em_quest_o.png)
+
+
+<p align ="justify"> As matérias mais votadas nessa questão foram: Física 1, Cálculo 1, MDS, Orientação a Objetos e TCC
+
+### Questão 05
+
+![1](https://image.ibb.co/jPTCjn/Quantas_fases_voc_acharia_ideial_para_um_game_curto.png)
+
+
+<p align ="justify"> Pode-se perceber que as pessoas preferem, em um jogo curto, 3 ou 4 fases.
+
+
+### Questão 06
+
+![1](https://image.ibb.co/gpydPn/De_0_a_4_o_quanto_voc_gosta_de_refer_ncias_dentro_de_jogos.png)
+
+
+<p align ="justify"> Das 135 respostas 91 indicaram um alto grau de preferência por referencias dentro de um jogo.
+
+### Questão 07
+
+![1](https://image.ibb.co/mO4wAS/De_0_a_4_o_quanto_voc_gosta_de_resolver_puzzles_em_um_jogo.png)
+
+
+<p align ="justify"> Das 135 respostas 60 indicaram um alto grau de preferência por puzzles dentro de um jogo e, verifica-se também que 47 pessoas
+gostam razoavelmente.
