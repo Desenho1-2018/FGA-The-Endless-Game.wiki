@@ -2,11 +2,7 @@
 * [Home | Início]()
 * [Apresentação]()
 ***
-# Pré-rastreabilidade
 
-* [Rich Picture]()
-
----------------------------------------
 # Gestão de Projeto
 * [Cronograma]()
 * [Metodologia do Projeto]()
@@ -17,6 +13,11 @@
    * [Plano de Comunicação]()
    * [Plano de Riscos]()
    * [Plano de Partes Interessadas]()
+
+---------------------------------------
+# Pré-rastreabilidade
+
+* [Rich Picture]()
 
 ---------------------------------------
 # Plano de Elicitação de Requisitos
