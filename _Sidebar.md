@@ -11,7 +11,7 @@
    * [Plano de Custos]()
    * [Plano de Recursos Humanos]()
    * [Plano de Comunicação]()
-   * [Plano de Riscos]()
+   * [Plano de Gerenciamento de Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos)
    * [Plano de Partes Interessadas]()
 
 ---------------------------------------
