@@ -23,11 +23,11 @@
 ## Elicitação 
 * [Rich Picture]()
 * [5W2H]()
-* [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/plano_de_elicitacao)
+* [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 
 ### Técnicas Aplicadas
 * [Brainstorming]()
-* [Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario)
+* [Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio)
 * [Observação Participativa]()
 * [MoSCoW]()
 ----------------------------------------
