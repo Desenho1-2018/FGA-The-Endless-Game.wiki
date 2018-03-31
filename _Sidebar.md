@@ -1,11 +1,14 @@
-***
-* [Home | Início]()
-* [Apresentação]()
+# [FGA - The Endless Game](https://github.com/Desenho1-2018/FGA-The-Endless-Game)
+
+# Apresentações
+* [Apresentação 1]()
+* [Apresentação 2]()
 ***
 
 # Gestão de Projeto
 * [Cronograma]()
-* [Metodologia do Projeto]()
+* [Abordagem do Projeto]()
+    * [Modelo]()
 * [Planos de Gestão]()
    * [Plano de Escopo]()
    * [Plano de Custos]()
@@ -15,12 +18,11 @@
    * [Plano de Partes Interessadas]()
 
 ---------------------------------------
-# Pré-rastreabilidade
+# Engenharia de Requisitos
 
+## Elicitação 
 * [Rich Picture]()
-
----------------------------------------
-# Plano de Elicitação de Requisitos
+* [5W2H]()
 * [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/plano_de_elicitacao)
 
 ### Técnicas Aplicadas
@@ -29,17 +31,14 @@
 * [Observação Participativa]()
 * [MoSCoW]()
 ----------------------------------------
-# Modelagem de Requisitos
-* Inicial
+## Modelagem de Requisitos
    * [Cenários]()
    * [Léxicos]()
-----------------------------------------
-* Tradicional
-   * [Diagrama de Classe]()
-   * [Diagrama de Sequência]()
-----------------------------------------
-* Intencional ou Orientada à Meta
-
+   * [NFR]()
    * [i* - Strategic Dependency Model]()
    * [i* - Strategic Rationale Model]()
-   * [NFR]()
+ 
+----------------------------------------
+## Modelagem do Sistema
+   * [Diagrama de Classe]()
+   * [Diagrama de Sequência]()
