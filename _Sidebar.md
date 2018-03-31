@@ -11,6 +11,7 @@
     * [Modelo]()
 * [Planos de Gestão]()
    * [Plano de Escopo]()
+   * [Plano de Tempo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Tempo)
    * [Plano de Custos]()
    * [Plano de Recursos Humanos]()
    * [Plano de Comunicação]()
@@ -20,7 +21,7 @@
 ---------------------------------------
 # Engenharia de Requisitos
 
-## Elicitação 
+## Elicitação
 * [Rich Picture]()
 * [5W2H]()
 * [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
@@ -37,7 +38,7 @@
    * [NFR]()
    * [i* - Strategic Dependency Model]()
    * [i* - Strategic Rationale Model]()
- 
+
 ----------------------------------------
 ## Modelagem do Sistema
    * [Diagrama de Classe]()
