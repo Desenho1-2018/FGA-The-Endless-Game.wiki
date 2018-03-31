@@ -4,25 +4,25 @@
 
 ## Índice
 
-[1 - Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#1---questionario)  
-&nbsp;&nbsp;[1.1 - Introdução](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#11---introdu%C3%A7%C3%A3o-do-question%C3%A1rio)  
-&nbsp;&nbsp;[1.2 - Questão 1](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#12---quest%C3%A3o-01)  
-&nbsp;&nbsp;[1.3 - Questão 2](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#13---quest%C3%A3o-02)  
-&nbsp;&nbsp;[1.4 - Questão 3](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#14---quest%C3%A3o-03)  
-&nbsp;&nbsp;[1.5 - Questão 4](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#15---quest%C3%A3o-04)  
-&nbsp;&nbsp;[1.6 - Questão 5](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#16---quest%C3%A3o-05)  
-&nbsp;&nbsp;[1.7 - Questão 6](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#17---quest%C3%A3o-06)  
-&nbsp;&nbsp;[1.8 - Questão 7](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#18---quest%C3%A3o-07)  
-[2 - Resultados](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#2---resultados)     
-&nbsp;&nbsp;[2.1 - Questão 1](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#21---quest%C3%A3o-01)    
-&nbsp;&nbsp;[2.2 - Questão 2](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#22---quest%C3%A3o-02)  
-&nbsp;&nbsp;[2.3 - Questão 3](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#23---quest%C3%A3o-03)  
-&nbsp;&nbsp;[2.4 - Questão 4](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#24---quest%C3%A3o-04)  
-&nbsp;&nbsp;[2.5 - Questão 5](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#25---quest%C3%A3o-05)  
-&nbsp;&nbsp;[2.6 - Questão 6](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#26---quest%C3%A3o-06)   
-&nbsp;&nbsp;[2.7 - Questão 7](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/questionario#27---quest%C3%A3o-07)   
+[1. Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#1-questionario)  
+&nbsp;&nbsp;[1.1. Introdução](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#11-introdu%C3%A7%C3%A3o-do-question%C3%A1rio)  
+&nbsp;&nbsp;[1.2.  Questão 1](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#12-quest%C3%A3o-01)  
+&nbsp;&nbsp;[1.3.  Questão 2](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#13-quest%C3%A3o-02)  
+&nbsp;&nbsp;[1.4.  Questão 3](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#14-quest%C3%A3o-03)  
+&nbsp;&nbsp;[1.5.  Questão 4](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#15-quest%C3%A3o-04)  
+&nbsp;&nbsp;[1.6.  Questão 5](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#16-quest%C3%A3o-05)  
+&nbsp;&nbsp;[1.7.  Questão 6](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#17-quest%C3%A3o-06)  
+&nbsp;&nbsp;[1.8.  Questão 7](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#18-quest%C3%A3o-07)  
+[2.  Resultados](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#2-resultados)     
+&nbsp;&nbsp;[2.1.  Questão 1](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#21-quest%C3%A3o-01)    
+&nbsp;&nbsp;[2.2.  Questão 2](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#22-quest%C3%A3o-02)  
+&nbsp;&nbsp;[2.3.  Questão 3](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#23-quest%C3%A3o-03)  
+&nbsp;&nbsp;[2.4.  Questão 4](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#24-quest%C3%A3o-04)  
+&nbsp;&nbsp;[2.5.  Questão 5](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#25-quest%C3%A3o-05)  
+&nbsp;&nbsp;[2.6.  Questão 6](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#26-quest%C3%A3o-06)   
+&nbsp;&nbsp;[2.7.  Questão 7](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio#27-quest%C3%A3o-07)   
 
-## 1. Questionario
+# 1. Questionario
 
 <p align ="justify"> No dia 26/03/2018 as 21 horas foi publicado o seguinte questionário visando a coleta dos desejos e caracterísitcas do público alvo.
 <p align ="justify"> O questionario ficou aberto do dia 26/03/2018 (21:00) até o dia 27/03/2018 (21:00) e foi públicado páginas do facebook tanto da FGA quanto do curso Engenharia de Software
@@ -90,7 +90,7 @@ ao questionario. Saber tal número é importante pois como o questionário foi a
 <p align ="justify"> Tal questão visa classificar o grau de preferência do público alvo por puzzles em jogos de estratégia.
 
 
-## 2. Resultados
+# 2. Resultados
 
 <p align ="justify"> Após o fechamento do questionário foram verificadas 135 respostas. Os resultados de cada questão estão descritos a seguir:
 
