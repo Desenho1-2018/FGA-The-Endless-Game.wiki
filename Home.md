@@ -1,5 +1,6 @@
-## FGA-The-Endless-Game
+# FGA - The Endless Game
 
+É um jogo de estratégia 2D desenvolvido para a matéria de Desenho de Software da Universidade de Brasília campus Gama. 
 
 ## Equipe do Projeto
 
