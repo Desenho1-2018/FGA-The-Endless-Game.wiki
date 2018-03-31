@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
-| 30/03/2017 | 0.1 | Abertura do documento | Stéfane Souza |
+| 30/03/2017 | 0.1 | Abertura do documento, Introdução, EAR, SWOT, Análise dos Riscos | Stéfane Souza |
 
 ## Índice
 [1. Introdução](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#1-introdu%C3%A7%C3%A3o)  
@@ -12,7 +12,7 @@
 [4.2 Impacto](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#42-impacto)  
 [4.3 Matriz Probabilidade X Impacto](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#43-matriz-probabilidade-x-impacto)  
 [4.4 Prioridade](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#44-prioridade)  
-[5. Referências Bibliográficas](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#5-refer%C3%AAncias-bibliogr%C3%A1ficas)  
+[6. Referências Bibliográficas](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#6-refer%C3%AAncias-bibliogr%C3%A1ficas)  
 
 # 1. Introdução
 <p align ="justify"> O plano de gerenciamentos de riscos tem o objetivo de identificar, realizar a análise, planejar as respostas e controlar os riscos encontrados, ou seja, estabelecer a visão do que acontecerá quando um risco for encontrado no projeto. Assim podendo minimizar os impactos negativos e ampliar os positivos. 
@@ -86,5 +86,15 @@
 |    Média   |  De 6 a 15 |
 |    Alta    | De 16 a 25 |
 
-# 5. Referências Bibliográficas
+# 5. Riscos Encontrados
+
+## 5.1 Riscos Técnicos
+* Riscos Negativos
+
+| Risco | Descrição | Impacto | Probabilidade | Prevenção | Ação | Prioridade |
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| RN01  |  Dificuldade da equipe com as tecnologias utilizadas    |   Muito alto  |   Média   |   Pareamento e treinamentos   |  Pareamento    |      |
+|      |      |      |      |      |      |      |
+
+# 6. Referências Bibliográficas
 > PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
