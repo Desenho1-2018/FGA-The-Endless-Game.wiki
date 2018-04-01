@@ -9,7 +9,7 @@ O nome de funções deve ser escrito em camelCase, com nomes significativos.
 Exemplo:
 
           void methodOne();
-O nome de classes deve seguir o padrão CamelCase.  
+O nome de classe deve ser escrito em maiúscula, juntando as palavras quando necessário.  
 Exemplo:
 
           class MyClass;
