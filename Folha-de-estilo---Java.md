@@ -59,11 +59,11 @@ Exemplos:
 ## Tamanho da linha e indentação:
 Evitar linhas maiores do que 120 caracteres;  
 Quando uma declaração não preencher em uma única linha, pode ser necessário quebrá-la;  
-Indente com 4 espaços simples — Seja consistente.  Não indente com a tecla TAB.  
+Indente com 2 espaços simples — Seja consistente.  Não indente com a tecla TAB.  
 Exemplo:  
 
 
-          if (personAge < 18 && // There is more than 80 characters here
+          if (personAge < 18 && // There is more than 120 characters here
               personVip == NULL )
 
 ## Espaçamento:
