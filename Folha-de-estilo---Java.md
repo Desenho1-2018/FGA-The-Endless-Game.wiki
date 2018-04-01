@@ -37,7 +37,7 @@ Exemplos:
           void rankingSchool(int value)
 
 
-## Use de chaves:
+## Uso de chaves:
 Deve ser aberta as chaves na mesma linha.  
 Exemplos:
 * Condicionais:
