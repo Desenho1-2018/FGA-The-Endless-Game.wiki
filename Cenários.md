@@ -10,7 +10,7 @@
 | [C02]() | **Carregar Jogo** |
 | [C03]() | **Selecionar Personagem** |
 | [C04]() | **Nomear Personagem** |
-| [C05]() | **Rodar Introdução** |
+| [C05](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C05---Rodar-Introdu%C3%A7%C3%A3o) | **Rodar Introdução** |
 | [C06]() |  **Iniciar Fase 01** |
 | [C07]() |  **Batalhar na Fase 01** |
 | [C08]() |  **Finalizar Fase 01** |
