@@ -34,7 +34,7 @@
 ----------------------------------------
 ## Modelagem de Requisitos
    * [Cenários](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Cen%C3%A1rios)
-   * [Léxicos]()
+   * [Léxicos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L%C3%A9xicos)
    * [NFR]()
    * [i* - Strategic Dependency Model]()
    * [i* - Strategic Rationale Model]()
