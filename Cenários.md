@@ -1,1 +1,22 @@
+| Data | Versão | Descrição | Autor |
+|----|------|-------------------------------|-----------|
+| 02/04/2018 | 0.1 | Criação do documento e listagem de cenários do C01 ao C15 | Lucas S. |
+
 ## Cenários
+
+| ID | Cenários |
+| [C01]() | **Iniciar Jogo** |
+| [C02]() | **Carregar Jogo** |
+| [C03]() | **Selecionar Personagem** |
+| [C04]() | **Nomear Personagem** |
+| [C05]() | **Rodar Introdução** |
+| [C06]() |  **Iniciar Fase 01** |
+| [C07]() |  **Batalhar na Fase 01** |
+| [C08]() |  **Finalizar Fase 01** |
+| [C09]() |  **Iniciar Fase 02** |
+| [C10]() |  **Batalhar na Fase 02** |
+| [C11]() |  **Finalizar Fase 02** |
+| [C12]() |  **Iniciar Fase 03** |
+| [C13]() |  **Batalhar na Fase 03** |
+| [C14]() |  **Finalizar Fase 03** |
+| [C15]() | **Rodar Zeramento** |
