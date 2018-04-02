@@ -12,7 +12,7 @@
 | [L04]() |  **Game Flow** |
 | [L05]() |  **Interface Gráfica** |
 | [L06]() |  **Vidas**  |
-| [L07]() |  **Morte** |
+| [L07]() |  **Mortes** |
 | [L08]() |  **Game Over** |
 | [L09]() |  **Engine** |
 | [L10]() | **Matérias** |
