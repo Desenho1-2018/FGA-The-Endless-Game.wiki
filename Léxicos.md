@@ -6,14 +6,14 @@
 
 | ID | Léxico |
 |-----------|----------------------------------------------|
-| [L01]() |  **Jogo** |
-| [L02]() | **Jogador** |
-| [L03]() |  **Game Design** |
-| [L04]() |  **Game Flow** |
-| [L05]() |  **Interface Gráfica** |
-| [L06]() |  **Vidas**  |
-| [L07]() |  **Mortes** |
-| [L08]() |  **Game Over** |
+| [L01](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L01----Jogo) |  **Jogo** |
+| [L02](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L02---Jogador) | **Jogador** |
+| [L03](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L03---Game-Design) |  **Game Design** |
+| [L04](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L04---Game-Flow) |  **Game Flow** |
+| [L05](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L05---Interface-Gr%C3%A1fica) |  **Interface Gráfica** |
+| [L06](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L06---Vidas) |  **Vidas**  |
+| [L07](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L07---Mortes) |  **Mortes** |
+| [L08](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L08---Game-Over) |  **Game Over** |
 | [L09]() |  **Engine** |
 | [L10]() | **Matérias** |
 | [L11]() |  **Menção** |
