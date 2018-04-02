@@ -21,7 +21,7 @@
 | [L13]() |  **Sprite Sheet** |
 | [L14]() |  **Frames** |
 | [L15]() |  **FPS** |
-| [L16]() | **Fases** |
+| [L16](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L16---Fases) | **Fases** |
 | [L17]() | **Menu** |
 | [L18]() | **Telas** |
 | [L19]() | **Save** |
