@@ -5,6 +5,7 @@
 ## Cenários
 
 | ID | Cenários |
+|-----|---------------------|
 | [C01]() | **Iniciar Jogo** |
 | [C02]() | **Carregar Jogo** |
 | [C03]() | **Selecionar Personagem** |
