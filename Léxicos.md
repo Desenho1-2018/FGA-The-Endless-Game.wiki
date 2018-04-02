@@ -1,6 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 02/04/2018 | 0.1 | Criação do documento e listagem de léxicos do L01 ao L20| Lucas S. |
+| 02/03/2018 | 0.2 | Adição dos léxicos do 01 ao 08 | Lucas S. |
 
 ## Léxicos
 
