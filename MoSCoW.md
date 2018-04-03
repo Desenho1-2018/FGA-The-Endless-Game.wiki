@@ -10,8 +10,7 @@ Esse documento foi baseado nos resultados obtidos das técnicas que foram utiliz
 |Sistema de batalha com perguntas|Três fases no jogo| Easter Eggs| Cinco fases no jogo|
 |Matérias como chefões das fases	| Referências à cultura pop| Nome do Personagem |Estilizar personagem |
 |Puzzles	|Personagem feminino e masculino| |
-|Menu Inicial|| |
-| Tela de Introdução| | | |
+|Menu Inicial|Tela de Introdução| |
 |Personagem possuir vidas|||
 |Tela de Zeramento|||
 |Câmera top down|||
