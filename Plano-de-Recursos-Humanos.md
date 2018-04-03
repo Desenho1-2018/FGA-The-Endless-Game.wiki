@@ -32,5 +32,5 @@
 <p align ="justify"> Como meio de comunicação a equipe optou pelas tecnologias Telegram e Google Drive.
 
 # 7. Referências Bibliográficas
->PMBOK: Project Management Book of Knowledge.
->MONTES, Eduardo. Disponível em: <https://escritoriodeprojetos.com.br/gerenciamento-dos-recursos-humanos-do-projeto>. Acessado em 01/04/2018.
+> * PMBOK: Project Management Book of Knowledge.
+> * MONTES, Eduardo. Disponível em: <https://escritoriodeprojetos.com.br/gerenciamento-dos-recursos-humanos-do-projeto>. Acessado em 01/04/2018.
