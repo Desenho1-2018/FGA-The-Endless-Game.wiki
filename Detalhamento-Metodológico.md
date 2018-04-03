@@ -30,16 +30,16 @@
 * O uso de cartões para determinar o que precisa ser feito, está sendo feito e o que está finalizado no projeto. 
 ![](https://www.culturaagil.com.br/wp-content/uploads/2014/12/kanban-quadro-simples.png)
 
-## 5. XP
+## 5. XP (eXtreme Programming)
 <p align ="justify"> É um framework ágil de desenvolvimento de software que visa produzir software de maior qualidade e maior qualidade de vida para a equipe de desenvolvimento. O objetivo principal do XP é levar ao extremo um conjunto de práticas que são ditas como boas na engenharia de software. Essas práticas do XP são fundamentadas em valores como Comunicação, Simplicidade, Feedback, Coragem e Coach.
 
 ### 5.1 Recursos Utilizados no Projeto
 * <b>Pair Programming (Programação em Pares)</b>
 
 ## 6. Referências Bibliográficas
-> Scrum. Disponível em: <http://www.desenvolvimentoagil.com.br/scrum/>. 
-> O uso de método Scrum em empresas de desenvolvimento de software de jogos. Martin Fabichak. 29 de novembro de 2009. Disponível em: <http://docplayer.com.br/131462-O-uso-de-metodo-scrum-emempresas-de-desenvolvimento-de-software-de-jogos.html>.
-> Rational Unified Process (RUP). Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/ovu_proc.htm>.  
-> Kanban. Disponível em: <https://www.culturaagil.com.br/kanban-do-inicio-ao-fim/>.   
-> XP. Disponível em: <https://www.agilealliance.org/glossary/xp/>.
+> Scrum. Disponível em: <http://www.desenvolvimentoagil.com.br/scrum/>.   
+> O uso de método Scrum em empresas de desenvolvimento de software de jogos. Martin Fabichak. 29 de novembro de 2009. Disponível em: <http://docplayer.com.br/131462-O-uso-de-metodo-scrum-emempresas-de-desenvolvimento-de-software-de-jogos.html>.   
+> Rational Unified Process (RUP). Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/ovu_proc.htm>.     
+> Kanban. Disponível em: <https://www.culturaagil.com.br/kanban-do-inicio-ao-fim/>.     
+> XP. Disponível em: <https://www.agilealliance.org/glossary/xp/>.   
  
