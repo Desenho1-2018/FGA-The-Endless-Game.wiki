@@ -16,7 +16,7 @@
   * Kleber Brito Moreira
   * Lucas Soares Souza
   * Mateus Vieira da Silva Roriz
-  * Rudmar Rodrigues
+  * Rudmar Rodrigues Campos Júnior
   * Sannya Santana de Arvelos
   * Stéfane Bogéa de Souza
   * Taynara de Jesus Carvalho
