@@ -30,7 +30,7 @@
 * [Brainstorming]()
 * [Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio)
 * [Observação Participativa]()
-* [MoSCoW]()
+* [MoSCoW](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/MoSCoW)
 ----------------------------------------
 ## Modelagem de Requisitos
    * [Cenários](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Cen%C3%A1rios)
