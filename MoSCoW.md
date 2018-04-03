@@ -1,6 +1,6 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
-|  01/03/2018    |  0.1  |  MoSCoW    | Taynara Carvalho |
+|  01/04/2018    |  0.1  |  MoSCoW    | Taynara Carvalho |
 ---
 
 Esse documento foi baseado nos resultados obtidos das técnicas que foram utilizadas no [Plano de Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Plano-de-Elicita%C3%A7%C3%A3o).
