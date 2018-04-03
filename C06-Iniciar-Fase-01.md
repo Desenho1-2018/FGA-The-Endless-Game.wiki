@@ -28,4 +28,4 @@ O [jogador](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L02---Jog
 
 ### Episódios  
 
-A [fase](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L16---Fases) em questão é acionada pelo [jogador](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L02---Jogador) ao se iniciar o [jogo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L01----Jogo).    
+A [fase](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L16---Fases) em questão é acionada pelo [jogador](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L02---Jogador).    
