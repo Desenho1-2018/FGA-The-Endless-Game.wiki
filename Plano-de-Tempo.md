@@ -15,4 +15,4 @@
 <p align ="justify"> O cronograma do projeto foi desenvolvido de acordo com os prazos que foram estabelecidos no plano de ensino da disciplina.
 
 # 5. Referências Bibliográficas
->CASTANHAGI, Rafael. Disponível em: <(https://projectdesignmanagement.com.br/blog/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/)>. Acessado em 31/03/2018.
+>CASTANHAGI, Rafael. Disponível em: <https://projectdesignmanagement.com.br/blog/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/>. Acessado em 31/03/2018.
