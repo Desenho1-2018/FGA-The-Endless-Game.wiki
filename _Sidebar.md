@@ -7,7 +7,7 @@
 
 # Gestão de Projeto
 * [Cronograma]()
-* [Abordagem do Projeto]()
+* [Detalhamento Metodológico](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Detalhamento-Metodol%C3%B3gico)
     * [Modelo]()
 * [Planos de Gestão]()
    * [Plano de Escopo]()
