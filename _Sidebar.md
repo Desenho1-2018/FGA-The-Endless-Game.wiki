@@ -36,8 +36,8 @@
    * [Cenários](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Cen%C3%A1rios)
    * [Léxicos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L%C3%A9xicos)
    * [NFR]()
-   * [i* - Strategic Dependency Model]()
-   * [i* - Strategic Rationale Model]()
+   * [i* - Strategic Dependency Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Dependency-Model)
+   * [i* - Strategic Rationale Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Rationale-Model)
 
 ----------------------------------------
 ## Modelagem do Sistema
