@@ -1,6 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 02/04/2018 | 0.1 | Criação do documento e listagem de cenários do C01 ao C15 | Lucas S. |
+| 02/04/2018 | 0.2 | Adição dos cenários do C01 ao C05 | Lucas S. |
 
 ## Cenários
 
