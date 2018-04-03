@@ -1,4 +1,4 @@
-## Mortes| Data       | Versão | Descrição                                                                                                                | Autor            |
+| Data       | Versão | Descrição                                                                                              | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  02/03/2018    |  0.1  |  Criação deste lexico | Lucas S. Souza |
 
