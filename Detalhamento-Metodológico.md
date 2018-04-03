@@ -28,6 +28,7 @@
 
 ### 4.1 Recursos Utilizados no Projeto
 * O uso de cartões para determinar o que precisa ser feito, está sendo feito e o que está finalizado no projeto. 
+
 ![](https://www.culturaagil.com.br/wp-content/uploads/2014/12/kanban-quadro-simples.png)
 
 ## 5. XP (eXtreme Programming)
@@ -37,9 +38,9 @@
 * <b>Pair Programming (Programação em Pares)</b>
 
 ## 6. Referências Bibliográficas
-> Scrum. Disponível em: <http://www.desenvolvimentoagil.com.br/scrum/>.   
-> O uso de método Scrum em empresas de desenvolvimento de software de jogos. Martin Fabichak. 29 de novembro de 2009. Disponível em: <http://docplayer.com.br/131462-O-uso-de-metodo-scrum-emempresas-de-desenvolvimento-de-software-de-jogos.html>.   
-> Rational Unified Process (RUP). Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/ovu_proc.htm>.     
-> Kanban. Disponível em: <https://www.culturaagil.com.br/kanban-do-inicio-ao-fim/>.     
-> XP. Disponível em: <https://www.agilealliance.org/glossary/xp/>.   
+> * Scrum. Disponível em: <http://www.desenvolvimentoagil.com.br/scrum/>.   
+> * O uso de método Scrum em empresas de desenvolvimento de software de jogos. Martin Fabichak. 29 de novembro de 2009. Disponível em: <http://docplayer.com.br/131462-O-uso-de-metodo-scrum-emempresas-de-desenvolvimento-de-software-de-jogos.html>.   
+> * Rational Unified Process (RUP). Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/ovu_proc.htm>.     
+> * Kanban. Disponível em: <https://www.culturaagil.com.br/kanban-do-inicio-ao-fim/>.     
+> * XP. Disponível em: <https://www.agilealliance.org/glossary/xp/>.   
  
