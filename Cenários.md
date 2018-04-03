@@ -6,10 +6,10 @@
 
 | ID | Cenários |
 |-----|---------------------|
-| [C01]() | **Iniciar Jogo** |
-| [C02]() | **Carregar Jogo** |
-| [C03]() | **Selecionar Personagem** |
-| [C04]() | **Nomear Personagem** |
+| [C01](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C01---Iniciar-Jogo) | **Iniciar Jogo** |
+| [C02](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C02---Carregar-Jogo) | **Carregar Jogo** |
+| [C03](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C03---Selecionar-Personagem) | **Selecionar Personagem** |
+| [C04](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C04---Nomear-Personagem) | **Nomear Personagem** |
 | [C05](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C05---Rodar-Introdu%C3%A7%C3%A3o) | **Rodar Introdução** |
 | [C06]() |  **Iniciar Fase 01** |
 | [C07]() |  **Batalhar na Fase 01** |
