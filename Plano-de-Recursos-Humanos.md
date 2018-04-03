@@ -33,4 +33,4 @@
 
 # 7. Referências Bibliográficas
 >PMBOK: Project Management Book of Knowledge.
->MONTES, Eduardo. Disponível em: >https://escritoriodeprojetos.com.br/gerenciamento-dos-recursos-humanos-do-projeto>. Acessado em 01/04/2018.
+>MONTES, Eduardo. Disponível em: <https://escritoriodeprojetos.com.br/gerenciamento-dos-recursos-humanos-do-projeto>. Acessado em 01/04/2018.
