@@ -27,7 +27,7 @@ Caso o trabalho tenha sido realizado por mais de um autor. O commit deverá poss
 `git commit -s`
 
 ## Política de Branches
-O repositório possui uma branch master, que possui objetivo de manter a versão estável do projeto. Possui também uma branch para desenvolvimento chamada devel, cujo objetivo é manter-se atualizada. Desta forma nenhum commit deve ser efetuado diretamente nestas branchs. As alterações devem ser criadas inicialmente em branchs de funcionalidades ou de configuração e correção, toda branch de nova funcionalidade deve ser criada a partir da branch Master.
+O repositório possui uma branch master, que possui objetivo de manter a versão estável do projeto. Possui também uma branch para desenvolvimento chamada devel, cujo objetivo é manter-se atualizada. Desta forma nenhum commit deve ser efetuado diretamente nestas branches. As alterações devem ser criadas inicialmente em branchs de funcionalidades ou de configuração e correção, toda branch de nova funcionalidade deve ser criada a partir da branch Master.
 
 ## Padrão para criação de branches
 Para o desenvolvimento de uma user story, uma nova branch deve ser criada a partir da Master, levando-se em consideração a seguinte nomenclatura: US[ID definido no product backlog]_Nome da user story.
@@ -36,4 +36,6 @@ Em se tratando de correção de algum tipo de defeito ou configuração de algo 
 ## Padrão para Issue
 Issues também podem ser criadas para tarefas que não estejam inclusas nas histórias de usuário. Caso uma issue não esteja implícita em uma história e sua complexidade justifique a criação de uma nova branch, esta deve ser criada obedecendo a convenção cammel case com o prefixo ISSUE seguida de seu número. Como exemplo, suponha uma issue cujo objetivo seja corrigir a conexão com o banco de dados e seu número seja 8, uma branch para tratar esta issue teria um nome como: ISSUE_08_FixConnectionWithDatabase.
 ## Política de aprovação
-Para cada US realizada deve-se dá um pull com a devel para dessa forma tentar a integração, mesclando assim a nova funcionalidade com as já existentes da melhor maneira possível, resolvendo se houver todos os conflitos. Após executado perfeitamente essa etapa, deve-se abrir um pull request(PR) para a Master, que deverá ser revisado e aceito por uma pessoa que não mexeu com o código da user story em questão.
+Para cada US realizada deve-se dá um pull com a devel para dessa forma tentar a integração, mesclando assim a nova funcionalidade com as já existentes da melhor maneira possível, resolvendo se houver todos os conflitos. Após executado perfeitamente essa etapa, deve-se abrir um pull request(PR) para a Master, que deverá ser revisado e aceito por uma pessoa que não mexeu com o código da user story em questão. Tais políticas de branches pode ser observado na imagem a seguir.
+
+![Branches](https://github.com/kleberbritomoreira10/GCS---SCT/blob/master/foto%20(1).jpg)
