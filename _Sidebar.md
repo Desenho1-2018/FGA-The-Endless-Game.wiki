@@ -25,18 +25,21 @@
 # Engenharia de Requisitos
 
 ## Elicitação
-* [Rich Picture](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Rich-Pictures)
-* [**5W2H**]()
+
+* [Criação do Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Reuni%C3%A3o-de-Cria%C3%A7%C3%A3o-do-Plano)
 * [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 
 ### Técnicas Aplicadas
-* [**Brainstorming Criação do Plano**]()
+
+* [Rich Picture](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Rich-Pictures)
+* [**5W2H**]()
 * [Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio)
 * [**Observação Participativa**]()
 * [**Brainstorming de Elicitação**]()
 * [MoSCoW](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/MoSCoW)
 * [**Backlog de Requisitos**]()
 * [**Backlog de Histórias de Usuário**]()
+
 ----------------------------------------
 ## Modelagem de Requisitos
    * [Cenários](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Cen%C3%A1rios)
