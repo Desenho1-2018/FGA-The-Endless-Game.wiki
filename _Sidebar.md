@@ -34,7 +34,7 @@
 * [Rich Picture](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Rich-Pictures)
 * [**5W2H**]()
 * [Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio)
-* [**Observação Participativa**]()
+* [**Etnografia**]()
 * [**Brainstorming de Elicitação**]()
 * [MoSCoW](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/MoSCoW)
 * [**Backlog de Requisitos**]()
