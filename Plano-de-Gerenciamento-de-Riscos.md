@@ -1,6 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 30/03/2017 | 0.1 | Abertura do documento, Introdução, EAR, SWOT, Análise dos Riscos | Stéfane Souza |
+| 02/04/2017 | 0.1 | Riscos Encontrados | Stéfane Souza |
 
 ## Índice
 [1. Introdução](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#1-introdu%C3%A7%C3%A3o)  
@@ -22,7 +23,7 @@
 
 ## 2.1. Categorias dos Riscos (EAR)
 #### Técnico
-* Requisitos: Refere-se a possível mudança de escopo devido uma elicitação com falhas
+* Requisitos: Refere-se a possível mudança de escopo devido uma elicitação com falhas.
 * Tecnologia: Refere-se aos riscos relacionados a ferramentas e tecnologias escolhidas para a execução do projeto.
 * Qualidade: Refere-se os riscos sobre usabilidade e qualidade do produto em geral.
 
@@ -86,15 +87,35 @@
 |    Média   |  De 6 a 15 |
 |    Alta    | De 16 a 25 |
 
-# 5. Riscos Encontrados
+# 6. Riscos Encontrados
 
-## 5.1 Riscos Técnicos
-* Riscos Negativos
+## 6.1 Riscos Técnicos
 
-| Risco | Descrição | Impacto | Probabilidade | Prevenção | Ação | Prioridade |
+| Risco | Descrição | Impacto | Prob. | Prevenção | Ação | Prioridade |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| RN01  |  Dificuldade da equipe com as tecnologias utilizadas    |   Muito alto  |   Média   |   Pareamento e treinamentos   |  Pareamento    |      |
-|      |      |      |      |      |      |      |
+| R01  |  Dificuldade da equipe com as tecnologias utilizadas    |   Muito alto  |   Média   |   Pareamento e treinamentos   |  Pareamento    |   15   |
+|  R02  |  Escopo mal definido   |   Muito alto   |   Baixa   | Revisar as técnicas do plano de elicitação  |   Redefinir o escopo   |   10   |
+
+## 6.2 Riscos Externos
+
+| Risco | Descrição | Impacto | Prob. | Prevenção | Ação | Prioridade |
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+|  R03  |  Greve na Universidade de Brasília   | Muito alto  | Alta  |  x  |   x   |   20   |
+
+## 6.3 Riscos Organizacionais
+
+| Risco | Descrição | Impacto | Prob. | Prevenção | Ação | Prioridade |
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+|  R04  |  Desistência da disciplina por membro do grupo ou falta de comprometimento   |   Muito alto   |  Baixa    |   Comunicação e motivação entre os membros   |   Distribuir novamente as tarefas   | 10 |
+|  R05  |   Dependência de atividades   |  Alto    |  Média    | Planejar corretamente as tarefas de cada sprint |   Reanalisar as dependências   |   12   |
+
+## 6.4 Riscos de Gerenciamento de Projetos
+
+| Risco | Descrição | Impacto | Prob. | Prevenção | Ação | Prioridade |
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+|  R06  |  Falta de comunicação no grupo   |  Alto    |  Muito baixa   |  Usar meios de comunicações comuns entre os membros    |  Utilizar um novo meio de comunicação   |  4    |
+|  R07  |  Planejamento errado de sprints   |   Alto   |  Média  |  Comunicação entre os membros    |  Cumprir atrasos na próxima sprint    |   12   |
+|  R08  |  Entregas atrasadas  |   Muito alto   |  Média  | Elaborar um cronograma  | Redefinir datas |   15   |
 
 # 6. Referências Bibliográficas
 > PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
