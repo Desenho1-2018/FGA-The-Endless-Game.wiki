@@ -10,7 +10,6 @@
 * 5W2H
 * Brainstorming
 * Questionário
-* Observação Participativa
 * Introspecção
 * Etnografia
 * MoSCoW
@@ -32,8 +31,6 @@
 ### Questionário
 
 <p align ="justify"> Após estabelecer um público alvo para o nosso produto, no caso um jogo, utilizando de um questionário pode-se avaliar este público. Permitindo que a elicitação a ser produzida seja guiada por tal avaliação.
-
-### Observação Participativa?
 
 ### Introspecção
 
