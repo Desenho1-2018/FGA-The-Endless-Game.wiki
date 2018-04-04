@@ -1,4 +1,4 @@
-# [FGA - The Endless Game](https://github.com/Desenho1-2018/FGA-The-Endless-Game)
+## [FGA - The Endless Game](https://github.com/Desenho1-2018/FGA-The-Endless-Game)
 
 ![FGA](https://i.imgur.com/CG5PDXg.png)
 
