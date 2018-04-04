@@ -39,3 +39,6 @@ Issues também podem ser criadas para tarefas que não estejam inclusas nas hist
 Para cada US realizada deve-se dá um pull com a devel para dessa forma tentar a integração, mesclando assim a nova funcionalidade com as já existentes da melhor maneira possível, resolvendo se houver todos os conflitos. Após executado perfeitamente essa etapa, deve-se abrir um pull request(PR) para a Master, que deverá ser revisado e aceito por uma pessoa que não mexeu com o código da user story em questão. Tais políticas de branches pode ser observado na imagem a seguir.
 
 ![Branches](https://github.com/kleberbritomoreira10/GCS---SCT/blob/master/foto%20(1).jpg)
+
+## 6. Referências Bibliográficas
+> PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
