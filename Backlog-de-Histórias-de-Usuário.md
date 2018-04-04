@@ -6,12 +6,12 @@
 
 | ID | Nome | Prioridade |
 |-----|----------------------|---------|
-| [US01]() | Create Game Object Class | 1 |
-| [US02]() | Create Enemy Class | 2 |
-| [US03]() | Create Player Class| 2 |
-| [US04]() | Create Sprite Class| 2 |
-| [US05]() | Create Block Entitie Class| 2 |
-| [US06]() | Create Question Class| 2 |
-| [US07]() | Create Screen Class | |
-| [US08]() | Create Menu Class | |
-| [US09]() | Create Level Class| |
+| [US01]() | Make Sprite | - |
+| [US02]() | Make Game Object | - |
+| [US04]() | Make Player | - |
+| [US04]() | Make Enemy | - |
+| [US06]() | Make Question | - |
+| [US05]() | Make Entitie | - |
+| [US07]() | Make Screen | - |
+| [US08]() | Make Menu | - |
+| [US09]() | Make Level | - |
