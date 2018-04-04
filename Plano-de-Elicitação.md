@@ -14,13 +14,14 @@
 
 ## 1. Plano de Elicitação
 
-<p align ="justify"> A elicitação de requisitos do sistema foi dividida em 5 etapas:
+<p align ="justify"> A elicitação de requisitos do sistema foi dividida em 6 etapas:
 
-* [Criação de Richpictures]()
-* [Questionário de Elicitação para o Público Alvo]()
-* [Brainstorming de Definição dos Requisitos]() (utilizando os documentos criados)
-* [Criação do Backlog de Requisitos]()
-* [Priorização dos requisitos]()
+* 1 [Criação de Richpictures]()
+* 2 [5W2H]()
+* 3 [Questionário de Elicitação para o Público Alvo]()
+* 4 [Brainstorming de Definição dos Requisitos]() (utilizando os documentos criados)
+* 5 [Criação do Backlog de Requisitos]()
+* 6 [Priorização dos requisitos]()
 
 ### 1.1. RichPicture
 
@@ -52,5 +53,5 @@ Logo, nesta etapa, lista-se todos os requisitos do sistema e se faz a reescrita 
 <p align ="justify"> Este plano de elicitação, após realizado uma primeira vez, pode ser realizado novamente tanto de forma completa como somente
 uma das etapas. Tal definição visa requisitos que possam surgir no decorrer da produção do projeto.
 
-
+<p align ="justify"> As técnicas de etnografia e introspecção serão aplicadas em paralelo às etapas 1, 2, 3 e 4 do plano de elicitação. Isso acontece pois tais técnicas são relacionadas à visão da equipe de elicitação de requisitos sobre o comportamento do público alvo.
 
