@@ -2,7 +2,7 @@
 |-------|-------------|---------------------------------|------------|
 | 04/04/2018 | 0.1 | Escrita do Bainstorming da Criação do Plano de Elicitação | Lucas S. |
 
-## Brainstorming para Criação do Plano de Elicitação
+## Reunião para Criação do Plano de Elicitação
 
 <p align ="justify"> Em um primeiro momento houve uma reunião presencial da equipe visando a elaboração do plano de elicitação de requisitos. Nesta reunião foram listadas todas as técnicas de elicitação de requisitos que mais se adequariam ao escopo inicial do projeto. As técnicas escolhidas foram:
 
