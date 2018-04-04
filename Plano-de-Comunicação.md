@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
-| 04/04/2018 | 0.1 | Criação do documento | Sannya Arvelos |
+| 03/04/2018 | 0.1 | Criação do documento | Sannya Arvelos |
 
 # 1. Introdução
 <p align ="justify"> A comunicação dentro da equipe é fundamental para a organização do projeto. A comunicação interna é importante para o levantamento de requisitos e para os pontos fortes e fracos do projeto. e um bom relacionamento da equipe.
