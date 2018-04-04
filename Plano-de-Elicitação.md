@@ -4,13 +4,13 @@
 
 ## Índice
 
-[1. Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#1-plano-de-elicita%C3%A7%C3%A3o)
-&nbsp;&nbsp;[1.1 RichPicture](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicitação#11-richpicture)
-&nbsp;&nbsp;[1.2 Questionário de Elicitação para o Público Alvo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#12-question%C3%A1rio-de-elicita%C3%A7%C3%A3o-para-o-p%C3%BAblico-alvo)
-&nbsp;&nbsp;[1.3 Brainstorming de Definição dos Requisitos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#13-brainstorming-de-defini%C3%A7%C3%A3o-dos-requisitos)
-&nbsp;&nbsp;[1.4 Criação do Backlog de Requisitos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#14-cria%C3%A7%C3%A3o-do-backlog-de-requisitos)
-&nbsp;&nbsp;[1.5 Priorização dos Requisitos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#15-prioriza%C3%A7%C3%A3o-dos-requisitos)
-&nbsp;&nbsp;[Observações](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#observa%C3%A7%C3%B5es)
+[1. Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#1-plano-de-elicita%C3%A7%C3%A3o)  
+&nbsp;&nbsp;[1.1 RichPicture](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicitação#11-richpicture)  
+&nbsp;&nbsp;[1.2 Questionário de Elicitação para o Público Alvo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#12-question%C3%A1rio-de-elicita%C3%A7%C3%A3o-para-o-p%C3%BAblico-alvo)  
+&nbsp;&nbsp;[1.3 Brainstorming de Definição dos Requisitos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#13-brainstorming-de-defini%C3%A7%C3%A3o-dos-requisitos)  
+&nbsp;&nbsp;[1.4 Criação do Backlog de Requisitos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#14-cria%C3%A7%C3%A3o-do-backlog-de-requisitos)  
+&nbsp;&nbsp;[1.5 Priorização dos Requisitos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#15-prioriza%C3%A7%C3%A3o-dos-requisitos)  
+&nbsp;&nbsp;[Observações](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o#observa%C3%A7%C3%B5es)  
 
 ## 1. Plano de Elicitação
 
