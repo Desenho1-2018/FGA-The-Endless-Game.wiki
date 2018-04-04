@@ -35,6 +35,7 @@
 * [**5W2H**]()
 * [Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio)
 * [**Etnografia**]()
+* [**Introspecção**]()
 * [**Brainstorming de Elicitação**]()
 * [MoSCoW](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/MoSCoW)
 * [**Backlog de Requisitos**]()
