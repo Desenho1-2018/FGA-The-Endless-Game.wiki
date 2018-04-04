@@ -19,3 +19,6 @@
 | Google Drive    | Acessibilidade dos documentos importantes para equipe           |
 | Google Hangouts | Canal de comunicação onde são feitas as reuniões não presenciais|
 | Telegram        | Principal meio de comunicação da equipe                         |
+
+# 4. Estratégia de Comunicação
+<p align ="justify"> Para discussões e definições importantes para o projeto são feitas reuniões presenciais e por Google Hangouts semanalmente. O principal meio de comunicação da equipe é o Telegram.
