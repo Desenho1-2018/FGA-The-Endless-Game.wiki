@@ -40,5 +40,5 @@ Para cada US realizada deve-se dá um pull com a devel para dessa forma tentar a
 
 ![Branches](https://github.com/kleberbritomoreira10/GCS---SCT/blob/master/foto%20(1).jpg)
 
-## 6. Referências Bibliográficas
+## Referências Bibliográficas
 > PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
