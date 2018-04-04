@@ -54,8 +54,8 @@ Logo, nesta etapa, lista-se todos os requisitos do sistema e se faz a reescrita 
 
 ## Observações
 
-<p align ="justify"> Este plano de elicitação, após realizado uma primeira vez, pode ser realizado novamente tanto de forma completa como somente
+* <p align ="justify"> Este plano de elicitação, após realizado uma primeira vez, pode ser realizado novamente tanto de forma completa como somente
 uma das etapas. Tal definição visa requisitos que possam surgir no decorrer da produção do projeto.
 
-<p align ="justify"> As técnicas de etnografia e introspecção serão aplicadas em paralelo às etapas 1, 2, 3 e 4 do plano de elicitação. Isso acontece pois tais técnicas são relacionadas à visão da equipe de elicitação de requisitos sobre o comportamento do público alvo.
+* <p align ="justify"> As técnicas de etnografia e introspecção serão aplicadas em paralelo às etapas 1, 2, 3 e 4 do plano de elicitação. Isso acontece pois tais técnicas são relacionadas à visão da equipe de elicitação de requisitos sobre o comportamento do público alvo.
 
