@@ -8,17 +8,17 @@
 ***
 
 # Gestão de Projeto
-* [Cronograma]()
+* [**Cronograma**]()
 * [Detalhamento Metodológico](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Detalhamento-Metodol%C3%B3gico)
-    * [Modelo]()
+    * [**Modelo**]()
 * [Planos de Gestão]()
    * [Plano de Gerenciamento do Escopo]()
    * [Plano de Tempo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Tempo)
-   * [Plano de Custos]()
+   * [**Plano de Custos**]()
    * [Plano de Recursos Humanos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Recursos-Humanos)
    * [Plano de Comunicação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
    * [Plano de Gerenciamento de Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos)
-   * [Plano de Partes Interessadas]()
+   * [**Plano de Partes Interessadas**]()
    * [Plano de Gestão e Configuração de Software](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software)
 
 ---------------------------------------
@@ -26,26 +26,29 @@
 
 ## Elicitação
 * [Rich Picture](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Rich-Pictures)
-* [5W2H]()
+* [**5W2H**]()
 * [Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 
 ### Técnicas Aplicadas
-* [Brainstorming]()
+* [**Brainstorming Criação do Plano**]()
 * [Questionário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Question%C3%A1rio)
-* [Observação Participativa]()
+* [**Observação Participativa**]()
+* [**Brainstorming de Elicitação**]()
 * [MoSCoW](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/MoSCoW)
+* [**Backlog de Requisitos**]()
+* [**Backlog de Histórias de Usuário**]()
 ----------------------------------------
 ## Modelagem de Requisitos
    * [Cenários](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Cen%C3%A1rios)
    * [Léxicos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L%C3%A9xicos)
-   * [NFR]()
+   * [**NFR**]()
    * [i* - Strategic Dependency Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Dependency-Model)
    * [i* - Strategic Rationale Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Rationale-Model)
 
 ----------------------------------------
 ## Modelagem do Sistema
-   * [Diagrama de Classe]()
-   * [Diagrama de Sequência]()
+   * [**Diagrama de Classe**]()
+   * [**Diagrama de Sequência**]()
 
 ----------------------------------------
 # Desenvolvimento
