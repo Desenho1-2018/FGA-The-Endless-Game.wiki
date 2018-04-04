@@ -5,4 +5,4 @@
 
 ## Etnografia
 
-** Definição do Público Alvo **
+**Definição do Público Alvo**
