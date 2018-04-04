@@ -1,5 +1,7 @@
 # [FGA - The Endless Game](https://github.com/Desenho1-2018/FGA-The-Endless-Game)
 
+![FGA](https://i.imgur.com/CG5PDXg.png)
+
 # Apresentações
 * [Apresentação 1]()
 * [Apresentação 2]()
