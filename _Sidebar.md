@@ -19,7 +19,7 @@
    * [Plano de Comunicação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
    * [Plano de Gerenciamento de Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos)
    * [Plano de Partes Interessadas]()
-   * [Plano de Gestão e Configuração de Software]()
+   * [Plano de Gestão e Configuração de Software](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software)
 
 ---------------------------------------
 # Engenharia de Requisitos
