@@ -1,6 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 30/03/2018 | 0.1 | Criação do documento e preenchimento de seus tópicos | Lucas S. |
+| 04/04/2018 | 0.2 | Adição das técnicas 5W2H, etnografia e introspecção | Lucas S. |
 
 ## Índice
 
