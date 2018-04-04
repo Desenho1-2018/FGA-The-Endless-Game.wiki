@@ -9,6 +9,7 @@
 ### Backlog de Requisitos
 
 | ID | Requisito |
+|-------|---------------------------------|
 | R01 | Menus: start, new game, load game |
 | R02 | Tela de introdução |
 | R03 | Câmera topdown |
