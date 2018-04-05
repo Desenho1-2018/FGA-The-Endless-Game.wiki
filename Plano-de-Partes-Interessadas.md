@@ -18,6 +18,6 @@
 | Monitores da Disciplina   |Contribui na avaliação do projeto, além de dar apoio no desenvolvimento do mesmo |
 
 
-# 5. Referências Bibliográficas
+# Referências Bibliográficas
 > * MONTES, Eduardo. Disponível em: <https://escritoriodeprojetos.com.br/gerenciar-o-engajamento-das-partes-interessadas>. Acessado em 04/04/2018.
 > * MONTES, Eduardo. Disponível em: <https://escritoriodeprojetos.com.br/controlar-o-engajamento-das-partes-interessadas>. Acessado em 04/04/2018.
