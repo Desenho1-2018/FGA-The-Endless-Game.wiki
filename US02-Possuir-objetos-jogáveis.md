@@ -10,5 +10,5 @@
 | Eu como | Usuário |
 | Desejo | Possuir objetos jogáveis no jogo |
 | Pois | assim poderei visualizar o mundo virtual |
-| Comentario | criação da classe game objects e game entitie |
+| Comentario | criação da classe game objects |
 | Dependência | Nenhum. |
