@@ -22,8 +22,7 @@
 
 <p align ="justify"> Portanto, a equipe de gerenciamento deve inspecionar a comunicação e a relação entre as partes envolvidas para garantir o sucesso do projeto.
 
-
-# Referências Bibliográficas
+# 4. Referências Bibliográficas
 > * PMBOK: Project Management Book of Knowledge.
 > * MONTES, Eduardo. Disponível em: <https://escritoriodeprojetos.com.br/gerenciar-o-engajamento-das-partes-interessadas>. Acessado em 04/04/2018.
 > * MONTES, Eduardo. Disponível em: <https://escritoriodeprojetos.com.br/controlar-o-engajamento-das-partes-interessadas>. Acessado em 04/04/2018.
