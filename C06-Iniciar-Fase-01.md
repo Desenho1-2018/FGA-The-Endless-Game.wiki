@@ -6,7 +6,8 @@
 
 ### Objetivo  
 
-Para que o jogador possa cumprir o objetivo do jogo, ele deve percorrer fases, este cenário trata a criação das fases do [jogo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L01----Jogo) baseado em labirintos e confrontos decididos por perguntas e respostas.  
+Para que o jogador possa cumprir o objetivo do jogo, ele deve percorrer fases, este cenário trata a criação das fases do [jogo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L01----Jogo) baseado em labirintos e confrontos decididos por perguntas e respostas.
+Esta fase, ao final do labirinto terá um desafio definido pelo boss Cálculo 1, o jogador deverá responder 3 perguntas corretamente para passar para próxima fase.   
 
 ### Contexto  
 
