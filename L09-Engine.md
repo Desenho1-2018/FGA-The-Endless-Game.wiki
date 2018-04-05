@@ -5,7 +5,7 @@
 | L09 | Engine |
 |----------------|-----------------------------|
 | **Nome** | Engine |
-| **Noção** |  Pessoa que joga, utiliza, o [jogo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L01----Jogo). |
-| **Classificação** | Sujeito |
-| **Impacto(s)** | O jogador acabou de [Rodar a Introdução](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C05---Rodar-Introdu%C3%A7%C3%A3o)   |
+| **Noção** |  é um programa de computador e/ou conjunto de bibliotecas, para simplificar e abstrair o desenvolvimento de jogos eletrônicos ou outras aplicações com gráficos em tempo real, para videogames e/ou computadores rodando sistemas operacionais. |
+| **Classificação** | Ferramenta |
+| **Impacto(s)** | Auxiliar na construção do jog   |
 | **Sinônimo(s)** | Motor de jogo |
