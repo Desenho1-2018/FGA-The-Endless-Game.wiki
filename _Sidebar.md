@@ -2,16 +2,13 @@
 
 ![FGA](https://i.imgur.com/CG5PDXg.png)
 
-# Apresentações
-* [Apresentação 1]()
-* [Apresentação 2]()
 ***
 
 # Gestão de Projeto
 * [**Cronograma**]()
 * [Detalhamento Metodológico](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Detalhamento-Metodol%C3%B3gico)
     * [**Modelo**]()
-* [Planos de Gestão]()
+* Planos de Gestão
    * [Plano de Gerenciamento do Escopo]()
    * [Plano de Tempo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Tempo)
    * [**Plano de Custos**]()
@@ -55,4 +52,4 @@
 
 ----------------------------------------
 # Desenvolvimento
-  * [Folha de estilo - Java](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Folha-de-estilo-para-a-linguagem-Java)
+  * [Folha de Estilo - Java](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Folha-de-estilo-para-a-linguagem-Java)
