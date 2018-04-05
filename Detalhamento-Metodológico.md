@@ -1,8 +1,8 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
-| 27/03/2017 | 0.1 | Abertura do documento, SCRUM, Kanban | Emanuel Holanda |
-| 01/04/2017 | 0.2 | SCRUM e Recursos, RUP e Recursos, Kanban e Recursos, XP e Recursos | Stéfane Souza |
-| 04/04/2017 | 0.3 | User Stories, Recursos RUP e Introdução | Stéfane Souza |
+| 27/03/2018 | 0.1 | Abertura do documento, SCRUM, Kanban | Emanuel Holanda |
+| 01/04/2018 | 0.2 | SCRUM e Recursos, RUP e Recursos, Kanban e Recursos, XP e Recursos | Stéfane Souza |
+| 04/04/2018 | 0.3 | User Stories, Recursos RUP e Introdução | Stéfane Souza |
 
 
 ## 1. Introdução
