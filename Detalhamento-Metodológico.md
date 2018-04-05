@@ -2,8 +2,11 @@
 |----|------|-------------------------------|-----------|
 | 27/03/2017 | 0.1 | Abertura do documento, SCRUM, Kanban | Emanuel Holanda |
 | 01/04/2017 | 0.2 | SCRUM e Recursos, RUP e Recursos, Kanban e Recursos, XP e Recursos | Stéfane Souza |
+| 04/04/2017 | 0.3 | User Stories, Recursos RUP e Introdução | Stéfane Souza |
+
 
 ## 1. Introdução
+<p align ="justify"> A escolha da metodologia de um projeto é sempre um parte crítica e importante do processo de desenvolvimento. O objetivo deste documento é mostrar as metodologias, processos ou abordagens existentes e explorar os pontos positivos escolhidos pelo grupo para adotar uma metodologia própria.
 
 ## 2. SCRUM
 <p align ="justify"> Scrum é uma metodologia ágil para gestão e planejamento de projetos de software e busca construir uma visão compartilhada do projeto, o que é totalmente coerente com o desenvolvimento de um trabalho em grupo. Um dos aspectos fortes de uma metodologia ágil de desenvolvimento de software é que essas são iterativas, ou seja, o trabalho é dividido em iterações, que são chamadas de Sprints no caso do Scrum. Ele faz uso de inspeções frequentes para possibilitar um melhor mapeamento e tomada de medidas corretivas para evitar maiores problemas. Dentro de uma sprint existem uma série de procedimentos a serem seguidos, alguns desses serão utilizados nesse projeto.
@@ -20,8 +23,8 @@
 <p align ="justify"> O Rational Unified Process (também chamado de processo RUP) é um processo de engenharia de software.  Ele oferece uma abordagem baseada em disciplinas para atribuir tarefas e responsabilidades dentro de uma organização de desenvolvimento.  Sua meta é garantir a produção de software de alta qualidade que atenda às necessidades dos usuários dentro de um cronograma e de um orçamento previsíveis. Uma característica desse processo é a produção de artefatos sendo esses usados para capturar e transmitir informações do projeto.
 
 ### 3.1 Recursos Utilizados no Projeto
-* <b>Documento de Arquitetura</b>
-* <b>Plano de Gerenciamento de Riscos</b>
+* <b>Documento de Arquitetura</b>: fornece uma visão geral de arquitetura abrangente do sistema, usando diversas visões de arquitetura para descrever diferentes aspectos do sistema.
+* <b>Plano de Gerenciamento de Riscos</b>: descreve detalhadamente como gerenciar os riscos associados a um projeto.
 
 ## 4. Kanban
 <p align ="justify"> No final de 1940, a Toyota encontrou um novo processo de engenharia que poderia ser empregado em seus negócios, o Kanban. É um dos métodos de desenvolvimento de software menos prescritivo, se tornando adaptável a quase qualquer tipo de cultura que não prescreve papéis ou práticas específicas.Ao contrário de outros métodos que forçam uma mudança desde o início, o Kanban busca a evolução, não a revolução. Faz uso de cartões para permitir a modelagem visual do processo produtivo. 
@@ -36,6 +39,7 @@
 
 ### 5.1 Recursos Utilizados no Projeto
 * <b>Pair Programming (Programação em Pares)</b>
+* <b>User Stories (Histórias de Usuário)</b>: Descreve o que o produto deve fazer em termos significativos para clientes e usuários. Essas histórias são descrições curtas de coisas que os usuários desejam fazer com o produto.
 
 ## 6. Referências Bibliográficas
 > * Scrum. Disponível em: <http://www.desenvolvimentoagil.com.br/scrum/>.   
