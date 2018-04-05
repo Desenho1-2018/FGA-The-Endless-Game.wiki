@@ -10,5 +10,5 @@
 | Eu como | Usuário |
 | Desejo | Poder começar o jogo em um menu alfa |
 | Pois | assim vejo mais organização no jogo |
-| Comentario | Criação das classes tela e menu |
+| Comentario | Criação das classes tela(se já não tiver sido criada) e menu |
 | Dependência | Nenhum. |
