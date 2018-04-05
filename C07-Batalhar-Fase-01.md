@@ -12,7 +12,7 @@ Verificar a completude da fase 01 para que o jogador possa passar para a próxim
 
 **Local** -  Computador desktop ou notebook.  
 **Tempo** - Qualquer momento.  
-**Pré-condições** - O [jogador](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L02---Jogador) ter chegado ao final do labirinto [nomear personagem](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C04---Nomear-Personagem).  
+**Pré-condições** - O [jogador](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L02---Jogador) ter chegado ao final do labirinto.  
 
 ### Atores  
 
