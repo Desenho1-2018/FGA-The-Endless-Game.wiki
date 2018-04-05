@@ -1,7 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
-| 30/03/2017 | 0.1 | Abertura do documento, Introdução, EAR, SWOT, Análise dos Riscos | Stéfane Souza |
-| 02/04/2017 | 0.1 | Riscos Encontrados | Stéfane Souza |
+| 30/03/2018 | 0.1 | Abertura do documento, Introdução, EAR, SWOT, Análise dos Riscos | Stéfane Souza |
+| 02/04/2018 | 0.1 | Riscos Encontrados | Stéfane Souza |
 
 ## Índice
 [1. Introdução](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos#1-introdu%C3%A7%C3%A3o)  
