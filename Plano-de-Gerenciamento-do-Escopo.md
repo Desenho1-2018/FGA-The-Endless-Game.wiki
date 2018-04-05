@@ -35,7 +35,7 @@ O processo de definição do escopo consistirá de 4 atividades básicas:
 O desenvolvimento da EAP será baseado nos requisitos necessários para o escopo do projeto. O projeto como um todo será dividido entre pacotes de atividades. Decidiu-se organizar esses pacotes seguindo uma ordem de forma que as entregas menores ficassem no seu devido tema de semelhança [2].
 O processo de Desenvolvimento da EAP pode ser observado pela figura abaixo:
 
-![FGA - The Endless Game](https://github.com/DesenhoMaster2017/SpaceShooter/wiki/Game-Design-Document)
+![FGA - The Endless Game](https://github.com/kleberbritomoreira10/GCS---SCT/blob/master/FGA%20%20The%20Endless%20Game(image).jpg)
 
 A manutenção da EAP, será tratada no tópico a seguir, porém é interessante ressaltar que após qualquer alteração de escopo, ela deverá ser revalidada. Essas alterações também impactarão o cronograma do projeto.
 ## Gestão de Mudanças do Escopo
