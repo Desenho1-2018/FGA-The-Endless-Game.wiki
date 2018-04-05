@@ -7,5 +7,5 @@
 | **Nome** | Engine |
 | **Noção** |  é um programa de computador e/ou conjunto de bibliotecas, para simplificar e abstrair o desenvolvimento de jogos eletrônicos ou outras aplicações com gráficos em tempo real, para videogames e/ou computadores rodando sistemas operacionais. |
 | **Classificação** | Ferramenta |
-| **Impacto(s)** | Auxiliar na construção do jog   |
+| **Impacto(s)** | Auxiliar na construção do jogo   |
 | **Sinônimo(s)** | Motor de jogo |
