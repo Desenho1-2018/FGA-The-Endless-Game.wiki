@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor |
 |-------|-------------|---------------------------------|------------|
-| 04/04/2018 | 0.1 | Transformação de requisitos em histórias de usuário - US01 a US08 | Lucas S. |
+| 04/04/2018 | 0.1 | Transformação de requisitos em histórias de usuário - US01 a US09 | Lucas S. |
 
 ## Backlog de Histórias de Usuário
 
