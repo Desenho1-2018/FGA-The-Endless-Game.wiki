@@ -47,6 +47,7 @@
 
 ----------------------------------------
 ## Modelagem do Sistema
+   * [Documento de Arquitetura](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Documento-de-Arquitetura)
    * [**Diagrama de Classe**]()
    * [**Diagrama de Sequência**]()
 
