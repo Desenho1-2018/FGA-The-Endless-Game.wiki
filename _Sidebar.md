@@ -11,7 +11,7 @@
 * Planos de Gestão
    * [Plano de Gerenciamento do Escopo]()
    * [Plano de Tempo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Tempo)
-   * [**Plano de Custos**]()
+   * [Plano de Custos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Custos)
    * [Plano de Recursos Humanos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Recursos-Humanos)
    * [Plano de Comunicação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Comunica%C3%A7%C3%A3o)
    * [Plano de Gerenciamento de Riscos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-de-Riscos)
