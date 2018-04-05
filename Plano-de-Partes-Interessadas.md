@@ -17,7 +17,13 @@
 | Professora da Disciplina  | Responsável por avaliar o projeto                                               |
 | Monitores da Disciplina   |Contribui na avaliação do projeto, além de dar apoio no desenvolvimento do mesmo |
 
+# 3. Gerenciar Partes Interessadas
+<p align ="justify"> Segundo o Guia PMBOK, Gerenciar o engajamento das partes interessadas é o processo de comunicação e interação com as partes interessadas para atender às suas necessidades e solucionar as questões à medida que ocorrerem.
+
+<p align ="justify"> Portanto, a equipe de gerenciamento deve inspecionar a comunicação e a relação entre as partes envolvidas para garantir o sucesso do projeto.
+
 
 # Referências Bibliográficas
+> * PMBOK: Project Management Book of Knowledge.
 > * MONTES, Eduardo. Disponível em: <https://escritoriodeprojetos.com.br/gerenciar-o-engajamento-das-partes-interessadas>. Acessado em 04/04/2018.
 > * MONTES, Eduardo. Disponível em: <https://escritoriodeprojetos.com.br/controlar-o-engajamento-das-partes-interessadas>. Acessado em 04/04/2018.
