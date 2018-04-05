@@ -13,7 +13,7 @@ Esta fase, ao final do labirinto terá um desafio definido pelo boss Métodos de
 
 **Local** -  Computador desktop ou notebook.  
 **Tempo** - Qualquer momento.  
-**Pré-condições** - O [jogador](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L02---Jogador) ter completado o cenário [nomear personagem](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C04---Nomear-Personagem).  
+**Pré-condições** - O [jogador](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L02---Jogador) ter completado o cenário [Finalizar Fase 01](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/C08-Finalizar-Fase-01).  
 
 ### Atores  
 
