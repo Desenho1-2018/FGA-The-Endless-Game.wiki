@@ -12,6 +12,7 @@
 
 ## 2. Representação da Arquitetura
 <p align ="justify"> A arquitetura adotada para o desenvolvimento do projeto é a Model-View-Controller (MVC) que é adotada pelo Java.
+
 * Model: É a que manipula informações de forma mais detalhada, sendo responsável pela leitura e escrita de dados, e também de suas validações. 
 
 * View: É a responsável por formatar as informações e apresentá-las ao usuário de forma organizada.
