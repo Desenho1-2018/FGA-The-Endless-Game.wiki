@@ -6,7 +6,7 @@
 
 ### Objetivo  
 
-Criação da primeira fase do [jogo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L01----Jogo) baseado em labirintos e confrontos decididos por perguntas e respostas.  
+Para que o jogador possa cumprir o objetivo do jogo, ele deve percorrer fases, este cenário trata a criação das fases do [jogo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L01----Jogo) baseado em labirintos e confrontos decididos por perguntas e respostas.  
 
 ### Contexto  
 
