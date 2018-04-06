@@ -47,10 +47,11 @@
 
 ----------------------------------------
 ## Modelagem do Sistema
-   * [Documento de Arquitetura](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Documento-de-Arquitetura)
    * [**Diagrama de Classe**]()
-   * [**Diagrama de Sequência**]()
 
 ----------------------------------------
 # Desenvolvimento
   * [Folha de Estilo - Java](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Folha-de-estilo-para-a-linguagem-Java)
+------------------------------------------
+## Apresentações
+* [Apresentação 1](https://drive.google.com/open?id=1-91vDaokx2A-e2Tw9warI8u0oWq3xbe9TZq1Skhqm2g)
