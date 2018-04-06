@@ -52,5 +52,5 @@ Logo, nesta etapa, lista-se todos os requisitos do sistema e se faz a reescrita 
 <p align ="justify"> Este plano de elicitação, após realizado uma primeira vez, pode ser realizado novamente tanto de forma completa como somente
 uma das etapas. Tal definição visa requisitos que possam surgir no decorrer da produção do projeto.
 
-
+<p align ="justify"> Vale ressaltar que em toda a elicitação as técnicas de Etnografia e Introspecção serão aplicadas paralelamente.
 
