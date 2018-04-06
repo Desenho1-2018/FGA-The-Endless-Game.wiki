@@ -2,6 +2,8 @@
 
 ![FGA](https://i.imgur.com/CG5PDXg.png)
 
+* [Game Design Document](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Game-Design-Document)
+
 ***
 
 # Gestão de Projeto
