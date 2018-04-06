@@ -15,8 +15,8 @@
 | [L06](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L06---Vidas) |  **Vidas**  |
 | [L07](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L07---Mortes) |  **Mortes** |
 | [L08](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L08---Game-Over) |  **Game Over** |
-| [L09]() |  **Engine** |
-| [L10]() | **Matérias** |
+| [L09](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L09-Engine) |  **Engine** |
+| [L10]() | **Matéria** |
 | [L11]() |  **Menção** |
 | [L12]() |  **Sprite** |
 | [L13]() |  **Sprite Sheet** |
