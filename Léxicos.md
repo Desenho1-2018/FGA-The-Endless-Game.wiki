@@ -16,15 +16,15 @@
 | [L07](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L07---Mortes) |  **Mortes** |
 | [L08](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L08---Game-Over) |  **Game Over** |
 | [L09](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L09-Engine) |  **Engine** |
-| [L10]() | **Matéria** |
-| [L11]() |  **Menção** |
-| [L12]() |  **Sprite** |
-| [L13]() |  **Sprite Sheet** |
-| [L14]() |  **Frames** |
-| [L15]() |  **FPS** |
+| [L10](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L10-Mat%C3%A9ria) | **Matéria** |
+| [L11](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L11-Men%C3%A7%C3%A3o) |  **Menção** |
+| [L12](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L12-Sprite) |  **Sprite** |
+| [L13](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L13-Sprite-Sheet) |  **Sprite Sheet** |
+| [L14](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L14-Frames) |  **Frames** |
+| [L15](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L15-FPS) |  **FPS** |
 | [L16](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L16---Fases) | **Fases** |
-| [L17]() | **Menu** |
-| [L18]() | **Telas** |
-| [L19]() | **Save** |
-| [L20]() | **Checkpoint** |
-| [L21]() | **Boss** |
+| [L17](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L17-Menu) | **Menu** |
+| [L18](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L18-Telas) | **Telas** |
+| [L19](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L19-Save) | **Save** |
+| [L20](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L20-Checkpoint) | **Checkpoint** |
+| [L21](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/L21-Boss) | **Boss** |
