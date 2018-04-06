@@ -18,12 +18,13 @@
 * <b>Sprint Review Meeting</b>: O time de desenvolvimento mostra o que foi alcançado durante o Sprint.
 * <b>Sprint Backlog</b>: É uma lista de tarefas que o time de desenvolvimento se compromete a fazer em uma sprint, essas tarefas são extraídos do Product Backlog.
 * <b>Sprint Retrospective</b>: Ocorre ao final de um Sprint e serve para identificar o que funcionou bem, o que pode ser melhorado e que ações serão tomadas para melhorar.
+* <b>User Stories (Histórias de Usuário)</b>: Descreve o que o produto deve fazer em termos significativos para clientes e usuários. Essas histórias são descrições curtas de coisas que os usuários desejam fazer com o produto.
 
 ## 3. RUP
 <p align ="justify"> O Rational Unified Process (também chamado de processo RUP) é um processo de engenharia de software.  Ele oferece uma abordagem baseada em disciplinas para atribuir tarefas e responsabilidades dentro de uma organização de desenvolvimento.  Sua meta é garantir a produção de software de alta qualidade que atenda às necessidades dos usuários dentro de um cronograma e de um orçamento previsíveis. Uma característica desse processo é a produção de artefatos sendo esses usados para capturar e transmitir informações do projeto.
 
 ### 3.1 Recursos Utilizados no Projeto
-* <b>Documento de Arquitetura</b>: fornece uma visão geral de arquitetura abrangente do sistema, usando diversas visões de arquitetura para descrever diferentes aspectos do sistema.
+* <b>Diagrama de Classe</b>: uma representação da estrutura e relações das classes que servem de modelo para objetos
 * <b>Plano de Gerenciamento de Riscos</b>: descreve detalhadamente como gerenciar os riscos associados a um projeto.
 
 ## 4. Kanban
@@ -39,7 +40,6 @@
 
 ### 5.1 Recursos Utilizados no Projeto
 * <b>Pair Programming (Programação em Pares)</b>
-* <b>User Stories (Histórias de Usuário)</b>: Descreve o que o produto deve fazer em termos significativos para clientes e usuários. Essas histórias são descrições curtas de coisas que os usuários desejam fazer com o produto.
 
 ## 6. Referências Bibliográficas
 > * Scrum. Disponível em: <http://www.desenvolvimentoagil.com.br/scrum/>.   
