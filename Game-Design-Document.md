@@ -34,6 +34,7 @@
 * Stéfane Bogéa - Programação e Game Design
 * Taynara de Jesus - Programação e Game Design
 * Emanuel Holanda - Programação e Game Design
+* Kleber Brito - Programação e Game Design
 
 ## 1.6 Influencias
 ### 1.6.1 Frânquia Pokémon
