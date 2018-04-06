@@ -37,6 +37,7 @@
 * [Brainstorming de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Brainstorming-de-Elicita%C3%A7%C3%A3o)
 * [MoSCoW](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/MoSCoW)
 * [Backlog de Requisitos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Brainstorming-de-Elicita%C3%A7%C3%A3o#backlog-de-requisitos)
+------------------------------
 * [Backlog de Histórias de Usuário](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Backlog-de-Hist%C3%B3rias-de-Usu%C3%A1rio)
 
 ----------------------------------------
