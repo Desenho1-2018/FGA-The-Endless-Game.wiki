@@ -7,7 +7,9 @@
 # Gestão de Projeto
 * [Cronograma](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Cronograma)
 * [Detalhamento Metodológico](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Detalhamento-Metodol%C3%B3gico)
-    * [**Modelo**]()
+    * [Modelo]()
+* [Folha de Estilo - Java](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Folha-de-estilo-para-a-linguagem-Java)
+
 * Planos de Gestão
    * [Plano de Gerenciamento do Escopo]()
    * [Plano de Tempo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Tempo)
@@ -20,7 +22,6 @@
 
 ---------------------------------------
 # Engenharia de Requisitos
-
 ## Elicitação
 
 * [Criação do Plano de Elicitação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Reuni%C3%A3o-de-Cria%C3%A7%C3%A3o-do-Plano)
@@ -49,9 +50,6 @@
 ## Modelagem do Sistema
    * [**Diagrama de Classe**]()
 
-----------------------------------------
-# Desenvolvimento
-  * [Folha de Estilo - Java](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Folha-de-estilo-para-a-linguagem-Java)
 ------------------------------------------
 ## Apresentações
 * [Apresentação 1](https://drive.google.com/open?id=1-91vDaokx2A-e2Tw9warI8u0oWq3xbe9TZq1Skhqm2g)
