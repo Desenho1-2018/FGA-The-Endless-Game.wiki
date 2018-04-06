@@ -26,6 +26,7 @@
 
 ### 1.5.2 Tamanho do Time
 <p align ="justify"> Oito membros:
+
 * Lucas Souza - Programação e Game Design
 * Mateus Roriz - Programação e Arte
 * Rudmar Rodrigues - Programação e Game Design
