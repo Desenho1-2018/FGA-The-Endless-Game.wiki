@@ -7,6 +7,6 @@
 | **Nome** | Save |
 | **Noção** | Registrar local de parada em determinada fase |
 | **Classificação** | Opção |
-| **Impacto(s)** | Poder dar continuidade do local de parada em determinada fase |
+| **Impacto(s)** | Poder dar continuidade em determinada fase |
 | **Sinônimo(s)** | Salvar, guardar, registrar |
 
