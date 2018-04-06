@@ -12,7 +12,7 @@
     * [Modelo]()
 * [Folha de Estilo - Java](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Folha-de-estilo-para-a-linguagem-Java)
 * Planos de Gestão
-   * [Plano de Gerenciamento do Escopo]()
+   * [Plano de Gerenciamento do Escopo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Gerenciamento-do-Escopo)
    * [Plano de Tempo](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Tempo)
    * [Plano de Custos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Custos)
    * [Plano de Recursos Humanos](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Plano-de-Recursos-Humanos)
