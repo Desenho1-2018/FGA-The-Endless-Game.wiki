@@ -1,4 +1,4 @@
-##Classe Windows
+## Classe Windows
 
 
 Até agora usamos a classe Window sem conhecer todos os seus métodos, só utilizamos aqueles que são suficientes para a maioria dos jogos.
