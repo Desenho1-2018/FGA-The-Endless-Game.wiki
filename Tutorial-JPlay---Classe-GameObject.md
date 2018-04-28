@@ -6,9 +6,10 @@ Obs.: Toda as classes GameImage, Animation, Sprite são filhas da classe GameObj
 
 As variáveis x, y, width e height são publicas, logo, podem ser acessadas do seguinte modo:
 
-GameObject obj = new GameObject();
 
 ```java
+
+GameObject obj = new GameObject();
 
 obj.x = 100; //Seta a coordenada X do objeto para 100
 
