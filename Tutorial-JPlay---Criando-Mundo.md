@@ -2,7 +2,7 @@ Criando o Mundo
 
 Primeiramente, antes de criar um mundo da física, é necessário criar um objeto da classe Window como no exemplo:
 
-``
+```java
 
 Window win = new Window(800,600);
 
