@@ -6,7 +6,7 @@ O construtor da classe é o seguinte:
 
 ```java
 
-						public Window(int width, int height); 
+public Window(int width, int height); 
 
 ```					
 
@@ -18,27 +18,28 @@ Exemplo: Cria e exibe uma janela com cor cinza e sem bordas
 
 ```java
 
-						package Window;
+package Window;
 
-						import JPlay.Window;
+import JPlay.Window;
 
-						/**
-						 * @author Gefersom Cardoso Lima
-						 * Federal Fluminense University - UFF - Brazil
-						 * Computer Science
-						 */
+/**
+* @author Gefersom Cardoso Lima
+* Federal Fluminense University - UFF - Brazil
+* Computer Science
+*/
 
-						public class Window001
-						{
-							//Create and show an window, gray and without borders.
-							//To quit press alt + F4
-							public static void main(String[] args)
-							{
-								//It creates an windows with 800 pixels of width and 600 pixels of height
-								///This command always has to be the first to be executed.
-								Window janela = new Window(800,600);
-							}
-						}
+public class Window001
+{
+//Create and show an window, gray and without borders.
+//To quit press alt + F4
+    public static void main(String[] args)
+    {
+        //It creates an windows with 800 pixels of width and 600 pixels of height
+	///This command always has to be the first to be executed.
+	Window janela = new Window(800,600);
+							
+     }
+}
 
 ```
 				
