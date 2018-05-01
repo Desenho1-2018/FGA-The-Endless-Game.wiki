@@ -20,4 +20,4 @@
 | [Criando uma Janela](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Tutorial-JPlay---Criando-uma-Janela) |
 | [Usando uma Imagem como Background](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Tutorial-JPlay---Usando-uma-imagem-como-background) |
 
-### Autoria: UFF - Universidade Federal Fluminense - Institudo de Computação - Ciência da Computação
+### Autoria: UFF - Universidade Federal Fluminense - Instituto de Computação - Ciência da Computação
