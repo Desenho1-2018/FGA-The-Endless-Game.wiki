@@ -25,9 +25,9 @@
 <p align ="justify"> Devido ao curto tempo para o cumprimento dos treinamentos a equipe decidiu por usar como recurso a programação em pares, com o propósito de nivelar o conhecimento de toda a equipe.
 
 # 6. Acompanhamento do Desempenho da Equipe
-<p align ="justify"> O acompanhamento da equipe será realizada a cada fim de _sprint_, onde acontece uma sequência de rituais em que os membros compartilha o desenvolvimento de suas tarefas durante toda a _sprint_.
+<p align ="justify"> O acompanhamento da equipe será realizada a cada fim de sprint, onde acontece uma sequência de rituais em que os membros compartilha o desenvolvimento de suas tarefas durante toda a sprint.
 
-<p align ="justify"> O acompanhamento das histórias será feita através da metodologia Kanban no qual será utilizado a tecnologia ZenHub no GitHub, na qual será criada _issues_ para o acompanhamento das histórias de usuário.
+<p align ="justify"> O acompanhamento das histórias será feita através da metodologia Kanban no qual será utilizado a tecnologia ZenHub no GitHub, na qual será criada issues para o acompanhamento das histórias de usuário.
 
 <p align ="justify"> Como meio de comunicação a equipe optou pelas tecnologias Telegram e Google Drive.
 
