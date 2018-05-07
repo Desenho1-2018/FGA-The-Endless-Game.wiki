@@ -15,6 +15,7 @@
 <p align ="justify"> Scrum é uma metodologia ágil para gestão e planejamento de projetos de software e busca construir uma visão compartilhada do projeto, o que é totalmente coerente com o desenvolvimento de um trabalho em grupo. Um dos aspectos fortes de uma metodologia ágil de desenvolvimento de software é que essas são iterativas, ou seja, o trabalho é dividido em iterações, que são chamadas de Sprints no caso do Scrum. Ele faz uso de inspeções frequentes para possibilitar um melhor mapeamento e tomada de medidas corretivas para evitar maiores problemas. Dentro de uma sprint existem uma série de procedimentos a serem seguidos, alguns desses serão utilizados nesse projeto.
 
 <p align ="justify"> Segundo Lopez (2016), existem três pilares fundamentais que apoiam o controle do processo empírico que são:
+
 * <b>Transparência.</b>
 * <b>Inspeção.</b>
 * <b>Adaptação.</b>
