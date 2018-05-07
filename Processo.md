@@ -4,6 +4,12 @@
 
 ## Processo
 
+### Versão 1.1 
+
+![](https://i.imgur.com/crEzi3b.png)
+Para ampliar, [clique aqui](https://i.imgur.com/crEzi3b.png).
+
+### Versão 1.0
 ![](https://i.imgur.com/BIUMCmK.png)
 
 Para ampliar, [clique aqui](https://i.imgur.com/BIUMCmK.png).
