@@ -4,7 +4,7 @@
 
 ----
 
-| US31 | ** Possuir Tela de Reintegração **                                                   |
+| US31 | **Possuir Tela de Reintegração**                                                   |
 |------|-------------------------------------------------------------|
 | Tipo | funcional |
 | Eu como | usuário |
