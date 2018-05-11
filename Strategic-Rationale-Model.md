@@ -7,3 +7,8 @@
 
 ![Rationale](https://i.imgur.com/azELz8X.png)
 [Clique aqui](https://i.imgur.com/azELz8X.png) para ampliar imagem.
+
+## Strategic Rationale Model 2.0
+
+![Rationale](https://i.imgur.com/9XaXnpg.png)
+[Clique aqui](https://i.imgur.com/9XaXnpg.png) para ampliar imagem.
