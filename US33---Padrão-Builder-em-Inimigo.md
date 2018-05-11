@@ -4,7 +4,7 @@
 
 ----
 
-| US33 | ** Possuir Padrão Builder em Inimigo **                                                   |
+| US33 | **Possuir Padrão Builder em Inimigo**                                                   |
 |------|-------------------------------------------------------------|
 | Tipo | funcional, refatoração |
 | Eu como | usuário |
