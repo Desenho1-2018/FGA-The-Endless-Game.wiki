@@ -48,7 +48,13 @@
    * [i* - Strategic Dependency Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Dependency-Model)
    * [i* - Strategic Rationale Model](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Strategic-Rationale-Model)
 
-----------------------------------------
+----------------------------------------  
+
+## Diagramas Dinâmicos  
+
+[Storyboard](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Storyboard)  
+
+----------------------------------------  
 ## Modelagem do Sistema
    * [Diagrama de Classe](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Diagrama-de-Classes)
    * [Diagrama de Sequência](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Diagrama-de-Sequencia)
