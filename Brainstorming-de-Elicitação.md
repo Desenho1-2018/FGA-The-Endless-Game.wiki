@@ -4,7 +4,12 @@
 
 ## Brainstorming de Elicitação
 
-<p align ="justify">No dia 29/03/2018 foi feita uma reunião visando detalhar, em cima dos documentos e resultados construídos segundo o plano de elicitação, os requisitos iniciais do sistema. Para tal foi feito um brainstorming pós leitura dos documentos e resultados e após o brainstorming a equipe listou os seguintes requisitos (já selecionando os mais relevantes ao projeto):
+## Brainstorming 1  
+
+<p align ="justify">No dia 29/03/2018 foi feita uma reunião visando detalhar, em cima dos documentos e resultados construídos segundo o plano de elicitação, os requisitos iniciais do sistema. Para tal foi feito um brainstorming pós leitura dos documentos e resultados e após o brainstorming a equipe listou os seguintes requisitos (já selecionando os mais relevantes ao projeto) R01 - R14.
+
+
+### Brainstorming 2  
 
 <p align ="justify">No dia 24/04/2018 foi feita uma segunda reunião visando a adição de novos requisitos ao sistema e, então, foram elicitados (em cima de um novo brainstorming sobre os artefatos já coletados) os requisitos R15 a R21.
 
