@@ -6,7 +6,7 @@
 
 | US24 | **Fluxo de Fases com State**                                                   |
 |------|-------------------------------------------------------------|
-| Tipo | refatoraçaõ |
+| Tipo | refatoração |
 | Eu como | desenvolvedor |
 | Desejo | que haja um controle de fases utilizando o padrão State |
 | Para | assim manter um controle mais fácil das fases |
