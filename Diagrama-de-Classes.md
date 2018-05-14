@@ -3,3 +3,5 @@
 ![1.0](https://image.ibb.co/k3S6nH/DIAGRAMA_DE_CLASSES_FGA_EG.png)
 
 [Clique aqui](https://image.ibb.co/k3S6nH/DIAGRAMA_DE_CLASSES_FGA_EG.png) para ampliar a imagem.
+
+![Diagrama de Classe](https://github.com/Desenho1-2018/FGA-The-Endless-Game/blob/devel/Diagrama%20de%20Classe%20final.png)
