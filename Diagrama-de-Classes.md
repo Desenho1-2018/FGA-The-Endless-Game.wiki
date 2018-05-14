@@ -6,4 +6,4 @@
 
 
 ### Diagrama de Classes 2.0
-![Diagrama de Classe](https://github.com/Desenho1-2018/FGA-The-Endless-Game/blob/devel/Diagrama%20de%20Classe%20final.png)
+![Diagrama de Classe Ultima Versão](https://github.com/Desenho1-2018/FGA-The-Endless-Game/blob/devel/Diagrama%20de%20Classe%20Ultima%20vers%C3%A3o.png)
