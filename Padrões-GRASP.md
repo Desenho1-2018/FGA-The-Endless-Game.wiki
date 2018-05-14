@@ -14,7 +14,7 @@
 
 <p align ="justify"> A aplicação desse padrão pode diminuir de forma significamente as linhas de código, deixando o código mais limpo e melhor organizado.
 
-<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumento na transparência e entendimento do projeto.
+<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto.
 
 
 # 3. Alta Coesão
@@ -22,7 +22,7 @@
 
 <p align ="justify"> A coesão alta garante maior clareza e facilidade de compreensão no projeto, bem como, classe altamente coesa pode ser usada para uma finalidade bastante específica e o favorecimento do acoplamento fraco.
 
-<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumento na transparência e entendimento do projeto. Como por exemplo a classe Introduction, por ser uma classe altamente coesa pode ser usada para uma finalidade bastante específica que seria a introdução do jogo.
+<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo a classe Introduction, por ser uma classe altamente coesa pode ser usada para uma finalidade bastante específica que seria a introdução do jogo.
 
 
 # 4. Baixo Acoplamento
@@ -32,7 +32,7 @@
 
 <p align ="justify"> O Baixo Acoplamento tem vantagem em seu uso tal que as classes são pouco afetadas por mudanças em outras  partes, assim como, as classes são simples de entender isoladamente, permitindo sua reutilização.
 
-<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumento na transparência e entendimento do projeto. Como por exemplo, é visto na classe  GameObject, por desacoplar e modularizar suas subclasses.
+<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo, é visto na classe  GameObject, por desacoplar e modularizar suas subclasses.
 
 
 # 5. Controlador
@@ -40,14 +40,18 @@
 
 <p align ="justify"> Por se tratar de uma jogo, nosso sistema tem demasiada interface gráfica, sendo assim tendo muitas classes Controladoras que foram difundidas por entre o código, para controlar o fluxo de dados e nas execuções de atividades realizadas por outras classes.
 
-<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumento na transparência e entendimento do projeto. Como por exemplo, na classe Scenario por delegar um novo elemento de interface com usuário.
+<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo, na classe Scenario por delegar um novo elemento de interface com usuário.
 
 
 # 6. Polimorfismo
-<p align ="justify">
+<p align ="justify"> As responsabilidade deste padrão, devem ser atribuídas a abstrações e não a objetos concretos, permitindo que eles possam variar conforme a necessidade. O Polimorfismo é um princípios de  Orientação a Objetos, onde as hierarquia são capazes de chamar métodos parecidos mas que executam ações diferentes.
 
-# 7. Variação Protegida
-<p align ="justify">
+<p align ="justify"> O Polimorfismo foi amplamente utilizado no código com o intuito de aumento na transparência e entendimento do projeto. Foi usado em quase todo as classes do projeto.
+
+# 7. Especialista
+<p align ="justify"> O Especialista tem o princípio de determinar quando devemos delegar  a responsabilidade para um outro objeto que seja especialista naquele domínio.
+
+<p align ="justify"> O Especialista mantém o encapsulamento o que favorece o baixo acoplamento. O comportamento fica distribuído entre as classes que têm a informação necessária, isso favorece a alta coesão. Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto.
 
 # 8. Referências Bibliográficas
 > * SILVA, Ramon F. Disponível em: <http://ramonsilva.net/boas-praticas/grasp/principios-grasp-controller/>. Acessado em 13 de Maio de 2018.
