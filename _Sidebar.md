@@ -58,7 +58,7 @@
 
 ## Padrões de Projeto
 
-  * [GRASP]()  
+  * [GRASP](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Padr%C3%B5es-GRASP)  
 
 ----------------------------------------  
 ## Modelagem do Sistema
