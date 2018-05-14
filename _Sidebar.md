@@ -54,6 +54,12 @@
 
 [Storyboard](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Storyboard)  
 
+----------------------------------------
+
+## Padrões de Projeto
+
+  * [GRASP]()  
+
 ----------------------------------------  
 ## Modelagem do Sistema
    * [Diagrama de Classe](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Diagrama-de-Classes)
