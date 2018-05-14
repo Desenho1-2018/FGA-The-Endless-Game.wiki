@@ -22,17 +22,17 @@
 
 <p align ="justify"> A coesão alta garante maior clareza e facilidade de compreensão no projeto, bem como, classe altamente coesa pode ser usada para uma finalidade bastante específica e o favorecimento do acoplamento fraco.
 
-<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo a classe _Introduction_ , por ser uma classe altamente coesa pode ser usada para uma finalidade bastante específica que seria a introdução do jogo.
+<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo a classe Introduction, por ser uma classe altamente coesa pode ser usada para uma finalidade bastante específica que seria a introdução do jogo.
 
 
 # 4. Baixo Acoplamento
-<p align ="justify"> Baixo Acoplamento gera maior independência entre as classes, como consequência ela reduz impacto de mudanças no sistema e favorece	reuso de classes.
+<p align ="justify"> Baixo Acoplamento gera maior independência entre as classes, como consequência ela reduz impacto de mudanças no sistema e favorece reuso de classes.
 
 <p align ="justify"> O Baixo Acoplamento consiste em reduzir o acoplamento em pontos de evolução ou de alta instabilidade do sistema.
 
 <p align ="justify"> O Baixo Acoplamento tem vantagem em seu uso tal que as classes são pouco afetadas por mudanças em outras  partes, assim como, as classes são simples de entender isoladamente, permitindo sua reutilização.
 
-<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo, é visto na classe  _GameObject_ , por desacoplar e modularizar suas subclasses.
+<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo, é visto na classe  GameObject, por desacoplar e modularizar suas subclasses.
 
 
 # 5. Controlador
@@ -40,7 +40,7 @@
 
 <p align ="justify"> Por se tratar de uma jogo, nosso sistema tem demasiada interface gráfica, sendo assim tendo muitas classes Controladoras que foram difundidas por entre o código, para controlar o fluxo de dados e nas execuções de atividades realizadas por outras classes.
 
-<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo, na classe _Scenario_ por delegar um novo elemento de interface com usuário.
+<p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo, na classe Scenario por delegar um novo elemento de interface com usuário.
 
 
 # 6. Polimorfismo
