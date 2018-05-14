@@ -46,7 +46,7 @@
 # 6. Polimorfismo
 <p align ="justify"> As responsabilidade deste padrão, devem ser atribuídas a abstrações e não a objetos concretos, permitindo que eles possam variar conforme a necessidade. O Polimorfismo é um princípios de  Orientação a Objetos, onde as hierarquia são capazes de chamar métodos parecidos mas que executam ações diferentes.
 
-<p align ="justify"> O Polimorfismo foi amplamente utilizado no código com o intuito de aumento na transparência e entendimento do projeto. Foi usado em quase todo as classes do projeto.
+<p align ="justify"> O Polimorfismo foi amplamente utilizado no código com o intuito de aumentar a transparência e entendimento do projeto. Foi usado em quase todo as classes do projeto.
 
 # 7. Especialista
 <p align ="justify"> O Especialista tem o princípio de determinar quando devemos delegar  a responsabilidade para um outro objeto que seja especialista naquele domínio.
