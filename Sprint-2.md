@@ -14,6 +14,7 @@
 - [x] [US28 - Possuir Referencias na Introdução](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/US28-Possuir-Referencias-na-Introdu%C3%A7%C3%A3o) 
 - [x] [US31 - Possuir Tela de Reintegração](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/US31-Possuir-Tela-de-Reintegra%C3%A7%C3%A3o) 
 - [x] [US32 - Possuir Tela de Jubiliamento](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/US32-Possuir-Tela-de-Jubiliamento) 
+- [x] [US24 - Fluxo de Fases com State](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/US24-Fluxo-de-Fases-com-State)
 
 #### Legenda
 - [x] Concluído
