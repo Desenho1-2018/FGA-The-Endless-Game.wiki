@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 13/05/2018 | 0.1 | Criação do documento | Stéfane Souza |
+| 13/05/2018 | 0.1 | Adição do Iterator e Remoção do Observer | Mateus Vieira |
 
 # 0. Padrões de Projeto
 <p align ="justify"> Um padrão de projeto nomeia, abstrai e identifica os aspectos-chave de uma estrutura de projeto comum para torná-la útil para a criação de um projeto orientado a objetos reutilizável. O padrão de projeto identifica as classes e instâncias participantes, seus papéis, colaborações e a distribuição de responsabilidades. Cada padrão de projeto focaliza um problema ou tópico particular de projeto orientado a objetos.  </p>
@@ -239,17 +240,7 @@ public class LevelStateMachine {
 ```
 
 
-
-## 4. Observer
-
-### 1.1 Contexto
-
-<p align ="justify"> Define uma dependência um-para-muitos entre objetos, de maneira que quando um objeto muda de estado todos os seus dependentes são notificados e atualizados automaticamente.
-
-### 1.2 Código
-
-
-## 5. Iterator
+## 4. Iterator
 
 ### 1.1 Contexto
 
@@ -291,5 +282,5 @@ protected GameObjectType playerCollision() {
 ```
 
 
-## 6. Referências Bibliográficas
+## 5. Referências Bibliográficas
 > Gamma, E., Helm, R., Johnson, R., Vlissides, J. Design Patterns: Elements of Reusable Object-Oriented Software. Addison Wesley, 2010.
