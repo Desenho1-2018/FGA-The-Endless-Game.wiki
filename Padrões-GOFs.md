@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |----|------|-------------------------------|-----------|
 | 13/05/2018 | 0.1 | Criação do documento | Stéfane Souza |
-| 13/05/2018 | 0.1 | Adição do Iterator e Remoção do Observer | Mateus Vieira |
+| 13/05/2018 | 0.2 | Adição do Iterator e Remoção do Observer | Mateus Vieira |
 
 # 0. Padrões de Projeto
 <p align ="justify"> Um padrão de projeto nomeia, abstrai e identifica os aspectos-chave de uma estrutura de projeto comum para torná-la útil para a criação de um projeto orientado a objetos reutilizável. O padrão de projeto identifica as classes e instâncias participantes, seus papéis, colaborações e a distribuição de responsabilidades. Cada padrão de projeto focaliza um problema ou tópico particular de projeto orientado a objetos.  </p>
