@@ -12,7 +12,7 @@
 # 2. Criador
 <p align ="justify"> O padrão Criador determina qual classe deve ser responsável pela criação de objetos, atribuindo a responsabilidade de criação a classes que realmente fazem sentido ter essa atribuição. Desse modo seu código fica mais fácil de manter e de testar.
 
-<p align ="justify"> A aplicação desse padrão pode diminuir de forma significamente as linhas de código, deixando o código mais limpo e melhor organizado.
+<p align ="justify"> A aplicação desse padrão pode diminuir de forma significamente as linhas de código, deixando o código mais limpo e melhor organizado.Um exemplo seria A classe NPc que assume a função de criar diferentes objetos. 
 
 <p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto.
 
@@ -20,7 +20,7 @@
 # 3. Alta Coesão
 <p align ="justify"> Coesão alta, assim como Baixo Acoplamento, são  princípios que devem ser considerados no projeto de objetos, pois, a má coesão traz acoplamento ruim e vice-versa. Classe com coesão alta tem um número relativamente pequeno de métodos, com funcionalidades relacionadas, e não executa muito trabalho, isso garante que cada classe execute apenas tarefas que estejam diretamente relacionadas.
 
-<p align ="justify"> A coesão alta garante maior clareza e facilidade de compreensão no projeto, bem como, classe altamente coesa pode ser usada para uma finalidade bastante específica e o favorecimento do acoplamento fraco.
+<p align ="justify"> A coesão alta garante maior clareza e facilidade de compreensão no projeto, bem como, classe altamente coesa pode ser usada para uma finalidade bastante específica e o favorecimento do acoplamento fraco. 
 
 <p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo a classe Introduction, por ser uma classe altamente coesa pode ser usada para uma finalidade bastante específica que seria a introdução do jogo.
 
@@ -28,7 +28,7 @@
 # 4. Baixo Acoplamento
 <p align ="justify"> Baixo Acoplamento gera maior independência entre as classes, como consequência ela reduz impacto de mudanças no sistema e favorece reuso de classes.
 
-<p align ="justify"> O Baixo Acoplamento consiste em reduzir o acoplamento em pontos de evolução ou de alta instabilidade do sistema.
+<p align ="justify"> O Baixo Acoplamento consiste em reduzir o acoplamento em pontos de evolução ou de alta instabilidade do sistema. como por exemplo a classe wall que so depende da classe  gameObject.
 
 <p align ="justify"> O Baixo Acoplamento tem vantagem em seu uso tal que as classes são pouco afetadas por mudanças em outras  partes, assim como, as classes são simples de entender isoladamente, permitindo sua reutilização.
 
@@ -36,9 +36,9 @@
 
 
 # 5. Controlador
-<p align ="justify"> A Controladora determina quais objetos são responsáveis por tratar eventos gerados na camada de interface com o usuário, além de delegar responsabilidades a outras classes e coordenar a interação dos principais objetos. Ela funciona como uma fachada para interação com o sistema e determina quais operações o sistema é capaz de realizar e também determina quais mensagens são enviadas ao usuário.
+<p align ="justify"> A Controladora determina quais objetos são responsáveis por tratar eventos gerados na camada de interface com o usuário, além de delegar responsabilidades a outras classes e coordenar a interação dos principais objetos. Ela funciona como uma fachada para interação com o sistema e determina quais operações o sistema é capaz de realizar e também determina quais mensagens são enviadas ao usuário. 
 
-<p align ="justify"> Por se tratar de uma jogo, nosso sistema tem demasiada interface gráfica, sendo assim tendo muitas classes Controladoras que foram difundidas por entre o código, para controlar o fluxo de dados e nas execuções de atividades realizadas por outras classes.
+<p align ="justify"> Por se tratar de uma jogo, nosso sistema tem demasiada interface gráfica, sendo assim tendo muitas classes Controladoras que foram difundidas por entre o código, para controlar o fluxo de dados e nas execuções de atividades realizadas por outras classes.A classe scenario tem como finalidade administrar se o ususario vai realizar uma pergunta, vai fazer reintegração , ou vai para o main menu. 
 
 <p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto. Como por exemplo, na classe Scenario por delegar um novo elemento de interface com usuário.
 
@@ -46,10 +46,10 @@
 # 6. Polimorfismo
 <p align ="justify"> As responsabilidade deste padrão, devem ser atribuídas a abstrações e não a objetos concretos, permitindo que eles possam variar conforme a necessidade. O Polimorfismo é um princípios de  Orientação a Objetos, onde as hierarquia são capazes de chamar métodos parecidos mas que executam ações diferentes.
 
-<p align ="justify"> O Polimorfismo foi amplamente utilizado no código com o intuito de aumentar a transparência e entendimento do projeto. Foi usado em quase todo as classes do projeto.
+<p align ="justify"> O Polimorfismo foi amplamente utilizado no código com o intuito de aumentar a transparência e entendimento do projeto. Foi usado em quase todo as classes do projeto.Como por exemplo a classe Scenario pois ela  trabalha com tres tipos de objetos diferentes Question , Reintegração ou Main Menu.
 
 # 7. Especialista
-<p align ="justify"> O Especialista tem o princípio de determinar quando devemos delegar  a responsabilidade para um outro objeto que seja especialista naquele domínio.
+<p align ="justify"> O Especialista tem o princípio de determinar quando devemos delegar  a responsabilidade para um outro objeto que seja especialista naquele domínio. NPC que tem a função de criar varios objetos . 
 
 <p align ="justify"> O Especialista mantém o encapsulamento o que favorece o baixo acoplamento. O comportamento fica distribuído entre as classes que têm a informação necessária, isso favorece a alta coesão. Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto.
 
