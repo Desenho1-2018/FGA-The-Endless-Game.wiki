@@ -12,8 +12,7 @@
 # 2. Criador
 <p align ="justify"> O padrão Criador determina qual classe deve ser responsável pela criação de objetos, atribuindo a responsabilidade de criação a classes que realmente fazem sentido ter essa atribuição. Desse modo seu código fica mais fácil de manter e de testar.
 
-<p align ="justify"> A aplicação desse padrão pode diminuir de forma significamente as linhas de código, deixando o código mais limpo e melhor organizado.Um exemplo seria A classe NPc que assume a função de criar diferentes objetos. 
-
+<p align ="justify"> A aplicação desse padrão pode diminuir de forma significamente as linhas de código, deixando o código mais limpo e melhor organizado.Um exemplo seria A classe NPc que assume a função de criar diferentes monstros, a classe Wall que como tem as informações para criar uma parede fica responsavel por sua criação. 
 <p align ="justify"> Tal padrão é usado constantemente no código com o intuito de aumentar a transparência e entendimento do projeto.
 
 
