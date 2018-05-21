@@ -14,3 +14,4 @@
 |Sannya Santana de Arvelos    |<sannyasantana@gmail.com>       |[SannyaArvelos](https://github.com/SannyaArvelos)               |
 |Stéfane Bogéa de Souza	      |<stefanesouza04@gmail.com>      |[stefanesouza](https://github.com/stefanesouza)                 |
 |Taynara de Jesus Carvalho	  |<tayhcarvalho@gmail.com>        |[tayh](https://github.com/tayh)                                 |
+|Iolane Andrade	  |<andrade.icaa@gmail.com>        |[IolaneAndrade](https://github.com/IolaneAndrade)                                 |
