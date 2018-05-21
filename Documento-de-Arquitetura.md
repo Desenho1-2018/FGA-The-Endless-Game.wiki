@@ -5,7 +5,7 @@
 
 ## 1. Introdução
 ### 1.1 Finalidade
-<p align ="justify"> A finalidade deste documento é apresentar a arquitetura escolhida para a construção do projeto. Serão expostas as visões arquiteturais utilizadas, tendo como objetivo deixar de forma explícita as decisões estabelecidas.
+<p align ="justify"> A finalidade deste documento é apresentar a arquitetura escolhida para a construção do framework do jogo FGA - The Endless Game  Serão expostas as visões arquiteturais utilizadas (frozenspot e hotspots), tendo como objetivo deixar de forma explícita as decisões estabelecidas.
 
 ### 1.2 Escopo
 <p align ="justify"> FGA - The Endless Game é um jogo de estratégia 2D direcionado para o público-alvo que são os alunos da Universidade de Brasília do Campus Game, especialmente alunos de Engenharia de Software. Este documento foi construído sobre a visão arquitetural utilizada na implementação do projeto.
