@@ -3,7 +3,7 @@
 | 03/04/2018 | 0.1 | Abertura do documento | Stéfane Souza |
 | 03/04/2018 | 0.2 | Introdução, Representação da Arquitetura, Restrições e Metas Arquiteturais e Visão Lógica | Stéfane Souza |
 | 20/05/2018 | 0.3 | Introdução, finalidade e Diagrama de classe  | Taynara Carvalho |
-| 20/05/2018 | 0.4 | Frozen e Hot Spots | Taynara Carvalho |
+| 20/05/2018 | 0.4 | Frozen e Hot Spots | Stéfane Souza |
 
 ## 1. Introdução
 ### 1.1 Finalidade
