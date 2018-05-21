@@ -12,12 +12,28 @@
 <p align ="justify"> FGA - The Endless Game é um jogo de estratégia 2D direcionado para o público-alvo que são os alunos da Universidade de Brasília do Campus Game, especialmente alunos de Engenharia de Software. Este documento foi construído sobre a visão arquitetural para um framework, onde partes do jogo poderão ser utilizada por terceiros, para construir fases de Questões e Coleta personalizáveis e de acordo com a necessidade do utlizador.
 
 ## 2. Representação da Arquitetura
+### Spots
+### 2.1 Frozen Spots
 
-**Especificar aqui os Frozenspots e Redspots.**
+* Level State Machine: Máquina de estado responsável por controlar as telas do jogo.
+* Scenario: Responsável por criar as cenas das fases, controle do personagem e desenhar objetos na tela.
+* GameObject: Responsável por montar a base de criação do jogo.
+* NPC: Responsável por criar o inimigo da fase e definir suas características, ações.
+* Player: Responsável pela criação completa do personagem principal do jogo (movimentação na tela, rapidez do movimento, controle no teclado,...)
 
-## 4. Visão Lógica
+### 2.2 Hot Spots
+
+* Level: Responsável por criar a base de uma fase do jogo.
+* Battle: Responsável por criar uma batalha entre o jogador e inimigo do jogo.
+* LevelTCC: Responsável pela criação de objetos da fase na tela, controla o tempo necessário para completar a fase.
+* ScoreScreen: Tela responsável por informar os jogador sua pontuação (menção) no jogo após concluir cada fase, fornece password para iniciar o jogo na fase seguinte. 
+* NPCPlan: Responsável por calcular o dano causado no inimigo.
+* Question: Responsável pela base de criação das perguntas usadas em cada fase.
+* NPCBuilder: Responsável por contruir um método padrão de pontos de dano para cada tipo de inimigo. 
+
+## 3. Visão Lógica
 <p align ="justify"> FGA - The Endless Game será desenvolvido em Java com a utilização da biblioteca JPlay.
 
-### 4.1 Diagrama de Classe
+### 3.1 Diagrama de Classe
 
 ![Diagrama de Classe](https://i.imgur.com/yXPgnIg.jpg)
