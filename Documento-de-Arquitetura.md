@@ -12,6 +12,8 @@
 
 ## 2. Representação da Arquitetura
 
+**Especificar aqui os Frozenspots e Redspots.**
+
 ## 4. Visão Lógica
 <p align ="justify"> FGA - The Endless Game será desenvolvido em Java com a utilização da biblioteca JPlay.
 
