@@ -74,7 +74,7 @@
 * [Apresentação 1](https://drive.google.com/open?id=1-91vDaokx2A-e2Tw9warI8u0oWq3xbe9TZq1Skhqm2g)
 
 ------------------------------------------
-## Framwork
+## Framework
 * [Classificação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Classifica%C3%A7%C3%A3o)
 * [Especificação](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Especifica%C3%A7%C3%A3o)
 * [Documento de Arquitetura](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/Documento-de-Arquitetura)
