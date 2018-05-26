@@ -37,4 +37,11 @@
 
 ### 3.1 Diagrama de Classe
 
-![Diagrama de Classe](https://i.imgur.com/yXPgnIg.jpg)
+#### Versão 1
+
+![diagrama](https://raw.githubusercontent.com/wiki/FGA-The-Endless-Game/img/diagramadeclasse2.jpg) 
+
+<p align="middle">Figura 1: Diagrama de classes com frozenSpots e hotSpots</p>
+
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/FGA-The-Endless-Game/img/diagramadeclasse2.jpg) 
+
