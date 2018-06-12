@@ -1,5 +1,5 @@
 ### Classificação de Tipo
-* O framework da FGA -  The Endless Game é classificada como _Caixa Cinza_ porque a reutilização se dá através de hotspots.
+* O framework da FGA -  The Endless Game é classificada como _Caixa Cinza_ porque a reutilização se dá através de hotspots e frozen spots.
 
 ### Classificação de Escopo
 
