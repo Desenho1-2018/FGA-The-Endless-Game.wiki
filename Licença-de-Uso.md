@@ -1,1 +1,1 @@
-<p align ="justify"> O projeto foi desenvolvido sobre a licença GPL v3 e todas as informações para os interessados pode ser visto no [arquivo de licença](https://github.com/Desenho1-2018/FGA-The-Endless-Game/wiki/GPL-v3).
+<p align ="justify"> O projeto foi desenvolvido sobre a licença GPL v3 e todas as informações para os interessados pode ser visto no [[arquivo de licença]].
