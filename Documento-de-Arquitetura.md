@@ -50,3 +50,4 @@
 ### N-Camadas
 ![N-camadas](https://i.imgur.com/oJvptRb.png)
 
+### Stand-alone
