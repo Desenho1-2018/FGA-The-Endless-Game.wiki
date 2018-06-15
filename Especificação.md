@@ -24,7 +24,9 @@
 ## Java
 ![java](https://imgur.com/2jUmTvd.png)
 
-<p align ="justify"> Java é uma linguagem de programação interpretada orientada a objetos, foi desenvolvida na década de 90 por uma equipe de programadores chefiada por James Gosling, na empresa Sun Microsystems.
+<p align ="justify"> Java é uma linguagem de programação interpretada orientada a objetos, foi desenvolvida na década de 90 por uma equipe de programadores chefiada por James Gosling, na empresa Sun Microsystems. Ao contrário das linguagens de programação convencionais que são compiladas para código nativo, a linguagem Java é compilada para um bytecode que é interpretado por uma máquina virtual (Java Virtual Machine, mais conhecida pela sua abreviação JVM).
 
-## Licença
-<p align ="justify"> A lincença usada no projeto foi a GPL v3.
+<p align ="justify"> Ainda é difícil encontrar jogos comerciais nessa linguagem, pouco a pouco a comunidade vai gerando jogos nessa linguagem.
+
+# Referências
+> * [1] PUC-Rio. Disponível em: <https://www.maxwell.vrac.puc-rio.br/8623/8623_3.PDF>. Acessado em: 13 de Junho de 2018.
