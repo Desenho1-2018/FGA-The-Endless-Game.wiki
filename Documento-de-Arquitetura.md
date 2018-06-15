@@ -45,3 +45,8 @@
 
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/Desenho1-2018/FGA-The-Endless-Game/img/diagramadeclasse2.jpg) 
 
+## 4. Estilo e Padrões Arquiteturais
+
+### N-Camadas
+![N-camadas](https://i.imgur.com/oJvptRb.png)
+
