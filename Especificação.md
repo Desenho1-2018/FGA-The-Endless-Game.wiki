@@ -17,7 +17,7 @@
 # 3. Tecnologia Utilizada
 
 ## JPlay
-![jplay](https://imgur.com/a/ljG5yGv.png)
+![jplay](https://imgur.com/Q8SM8BU.png)
 
 <p align ="justify"> A Jplay foi criada por alunos da Universidade Federal Fluminense. Ela é uma biblioteca para criação de jogos 2D, que faz uso da linguagem Java.
 
