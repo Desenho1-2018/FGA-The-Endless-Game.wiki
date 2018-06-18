@@ -2,6 +2,7 @@
 |----|------|-------------------------------|-----------|
 | 30/03/2018 | 0.1 | Criação do documento e preenchimento de seus tópicos | Lucas S. |
 | 04/04/2018 | 0.2 | Adição das técnicas 5W2H, etnografia e introspecção | Lucas S. |
+| 18/06/2018 | 0.3 | Observação Participativa | Mateus Roriz |
 
 ## Índice
 
@@ -53,6 +54,10 @@ Logo, nesta etapa, lista-se todos os requisitos do sistema e se faz a reescrita 
 ### 1.6. Priorização dos Requisitos
 
 <p align ="justify"> Com todas as histórias de usuário escritas no plano de elicitação em mãos se faz a priorização das próprias. A técnica utilizada para a priorização será a MoSCoW.
+
+### 1.7. Observação Participativa 
+<p align ="justify">A observação participativa é uma técnica usada para elicitar requisitos de uma forma participativa, Onde o desenvolvedor passa a agir como um determinado usuário para entender suas necessidades e funcionalidades. Aqui a observação participativa foi utilizada para elicitar os requisitos de um possível usuário-desenvolvedor em cima de um Framework para o jogo desenvolvido na primeira parte da matéria de Desenho e Arquitetura de Software, "FGA- The endless Game".
+
 
 ## Observações
 
